@@ -3,6 +3,8 @@ import { SECTIONS } from './sections';
 import { renderHome } from './pages/home';
 import { installPortraitFallback } from './shared/dom';
 import { installSfx } from './shared/sfx';
+import { installGithubStars } from './shared/github-stars';
+import { installSectionNav } from './shared/section-nav';
 
 const app = document.getElementById('app')!;
 const nav = document.getElementById('nav')!;
@@ -23,6 +25,7 @@ function route() {
   const section = SECTIONS.find((s) => s.route === first);
   if (section) section.render(app, params);
   else renderHome(app);
+  installSectionNav(app);
 
   for (const a of nav.querySelectorAll<HTMLAnchorElement>('a')) {
     if (a.dataset.route === section?.route) a.setAttribute('aria-current', 'page');
@@ -34,5 +37,6 @@ function route() {
 
 installPortraitFallback();
 installSfx(document.getElementById('sfx-toggle') as HTMLButtonElement);
+void installGithubStars();
 window.addEventListener('hashchange', route);
 route();
