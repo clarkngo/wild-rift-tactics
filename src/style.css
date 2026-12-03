@@ -10,6 +10,8 @@
   --neutral: #d9a53a;
   --bad: #e0565b;
   --radius: 12px;
+  --team-gen: #c8a24a;
+  --team-blg: #4fa3e0;
   color-scheme: dark;
 }
 
@@ -343,8 +345,8 @@ a.filter { text-decoration: none; }
 .wf-winner { outline: 2px solid var(--gold); }
 .wf-gen { --team: #c8a24a; }
 .wf-blg { --team: #4fa3e0; }
-.wf-gen-text { color: #c8a24a; }
-.wf-blg-text { color: #4fa3e0; }
+.wf-gen-text { color: var(--team-gen); }
+.wf-blg-text { color: var(--team-blg); }
 .wf-tag { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; padding: 1px 8px; border-radius: 999px; color: var(--bg); background: var(--team); }
 .wf-v { color: var(--muted); font-size: 13px; text-transform: uppercase; }
 .wf-status { margin: 12px 0 0; font-size: 14px; color: var(--muted); }
@@ -366,8 +368,8 @@ a.filter { text-decoration: none; }
 .wf-duel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
 .wf-role { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); }
 .wf-edge-tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
-.wf-edge-gen { color: #c8a24a; border-color: #c8a24a; }
-.wf-edge-blg { color: #4fa3e0; border-color: #4fa3e0; }
+.wf-edge-gen { color: var(--team-gen); border-color: var(--team-gen); }
+.wf-edge-blg { color: var(--team-blg); border-color: var(--team-blg); }
 .wf-duel-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 6px; }
 .wf-duel-p { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 6px; border-radius: 8px; }
 .wf-duel-p:last-child { flex-direction: row-reverse; text-align: right; }
@@ -536,3 +538,21 @@ a.filter { text-decoration: none; }
   }
   .filters.on-page::before { content: 'On this page'; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-bottom: 2px; }
 }
+
+/* ---------- Light theme: swaps the palette; pixel art keeps its dark backdrop ---------- */
+html.light {
+  --bg: #f6f4ee;
+  --surface: #ffffff;
+  --surface-2: #ece8dc;
+  --border: #d6d0c0;
+  --text: #1a2030;
+  --muted: #545c6e;
+  --gold: #8a6510;
+  --good: #1f7a4c;
+  --neutral: #8a6510;
+  --bad: #b8323a;
+  --team-gen: #8a6510;
+  --team-blg: #1f62a3;
+  color-scheme: light;
+}
+html.light .gh-star { fill: #b8860b; }

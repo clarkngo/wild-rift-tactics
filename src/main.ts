@@ -3,6 +3,7 @@ import { SECTIONS } from './sections';
 import { renderHome } from './pages/home';
 import { installPortraitFallback } from './shared/dom';
 import { installSfx } from './shared/sfx';
+import { installThemeToggle } from './shared/theme';
 import { installGithubStars } from './shared/github-stars';
 import { installSectionNav } from './shared/section-nav';
 
@@ -36,6 +37,7 @@ function route() {
 }
 
 installPortraitFallback();
+installThemeToggle(document.getElementById('theme-toggle') as HTMLButtonElement);
 installSfx(document.getElementById('sfx-toggle') as HTMLButtonElement);
 void installGithubStars();
 window.addEventListener('hashchange', route);

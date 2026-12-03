@@ -5,6 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Wild Rift Baron lane matchups: counters, trading patterns and laning tips." />
     <meta name="theme-color" content="#0b1220" />
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t ? t === 'light' : matchMedia('(prefers-color-scheme: light)').matches) document.documentElement.classList.add('light');
+      } catch (e) {}
+    </script>
     <title>Wild Rift Tactics</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2 29 9v14L16 30 3 23V9z' fill='%23c8a24a'/></svg>" />
   </head>
@@ -14,6 +20,7 @@
       <div class="header-actions">
         <nav id="nav" aria-label="Sections"></nav>
         <a class="gh-stars" href="https://github.com/clarkngo/wild-rift-tactics" rel="noopener" aria-label="Wild Rift Tactics on GitHub">GitHub<span class="gh-count" hidden><svg class="gh-star" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg><b class="gh-n"></b></span></a>
+        <button id="theme-toggle" class="sfx-toggle" type="button"></button>
         <button id="sfx-toggle" class="sfx-toggle" type="button" title="Sound effects"></button>
       </div>
     </header>
