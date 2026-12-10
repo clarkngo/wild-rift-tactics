@@ -556,3 +556,43 @@ html.light {
   color-scheme: light;
 }
 html.light .gh-star { fill: #b8860b; }
+
+/* 5v5 draft reads */
+#reads, #lanes, #callouts, #plan, #patterns, #drafts, #add { scroll-margin-top: 100px; }
+.dr-questions { margin: 0; padding-left: 22px; }
+.dr-questions li + li { margin-top: 6px; }
+.dr-group { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold); margin: 16px 0 8px; }
+.dr-cards { display: grid; gap: 10px; }
+.dr-card { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: inherit; text-decoration: none; }
+.dr-card:hover, .dr-card:focus-visible { border-color: var(--gold); }
+.dr-card strong { font-size: 1.02rem; margin-top: 4px; }
+.dr-card small { color: var(--muted); }
+.dr-mini { display: flex; gap: 4px; }
+.dr-mini .portrait { width: 32px; height: 32px; border-radius: 6px; }
+.dr-mini-vs { font-size: 11px; color: var(--muted); text-transform: uppercase; }
+.dr-note { margin: 6px 0 14px; color: var(--muted); font-size: 14px; }
+.dr-board { display: grid; gap: 12px; margin-top: 8px; }
+.dr-team h3 { margin: 0 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.dr-picks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.dr-picks li { display: grid; justify-items: center; gap: 2px; text-align: center; padding: 8px 2px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); min-width: 0; }
+.dr-picks .portrait { width: 48px; height: 48px; }
+.dr-picks strong { font-size: 13px; line-height: 1.2; overflow-wrap: anywhere; }
+.dr-picks small { font-size: 11px; color: var(--muted); }
+.dr-picks .dr-you { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+.dr-picks .dr-you small { color: var(--gold); }
+.dr-reads { margin: 0; display: grid; gap: 8px; }
+.dr-reads > div { padding: 10px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.dr-reads dt { font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dr-reads dt small { font-weight: 400; color: var(--muted); font-size: 12px; }
+.dr-reads dd { margin: 4px 0 0; color: var(--muted); }
+.dr-edge { font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; }
+.dr-edge-us { color: var(--good); }
+.dr-edge-them { color: var(--bad); }
+.dr-edge-even { color: var(--neutral); }
+.dr-callouts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.dr-callouts li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--side); }
+.dr-callouts .portrait { width: 36px; height: 36px; flex: none; }
+.dr-callouts small { color: var(--muted); margin-left: 6px; font-size: 12px; }
+.dr-callouts p { margin: 4px 0 0; }
+.dr-side-us { --side: var(--good); }
+.dr-side-them { --side: var(--bad); }
