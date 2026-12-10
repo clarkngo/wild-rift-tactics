@@ -89,8 +89,47 @@ for (const lane of lanes.lanes) {
   for (const t of lane.types) if (!(t.identity?.length >= 40) || !(t.winCondition?.length >= 40)) where(`${t.id} identity/winCondition too thin`);
 }
 
+// Draft reads (drafts.json): every draft has 5 picks a side, all five questions answered,
+// lanes and callouts point at real roles, and every pattern is defined and used.
+const dr = JSON.parse(readFileSync(new URL('../src/features/draft-reads/drafts.json', import.meta.url), 'utf8'));
+const ROLES = ['baron', 'jungle', 'mid', 'dragon', 'support'];
+const EDGES = ['us', 'them', 'even'];
+const patternIds = new Set(dr.patterns.map((p) => p.id));
+const usedPatterns = new Set();
+for (const p of dr.patterns) {
+  if (!dr.groups.includes(p.group)) errors.push(`drafts.json pattern ${p.id}: unknown group "${p.group}"`);
+  if (!(p.spot?.length >= 60) || !(p.plan?.length >= 2)) errors.push(`drafts.json pattern ${p.id}: spot/plan too thin`);
+}
+const draftIds = new Set();
+for (const d of dr.drafts) {
+  const where = (s) => errors.push(`drafts.json ${d.id}: ${s}`);
+  if (draftIds.has(d.id)) where('duplicate id');
+  draftIds.add(d.id);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d.added) || typeof d.patch !== 'string' || typeof d.reviewed !== 'boolean') where('needs added (YYYY-MM-DD), patch, reviewed');
+  if (!['high', 'medium', 'low'].includes(d.confidence)) where('bad confidence');
+  if (!ROLES.includes(d.you)) where(`bad role for you "${d.you}"`);
+  for (const side of ['us', 'them'])
+    if (d[side]?.map((p) => p.role).sort().join() !== [...ROLES].sort().join() || d[side].some((p) => !p.name || !p.img))
+      where(`${side} needs one pick per role with name and img`);
+  for (const q of dr.questions) {
+    const r = d.reads?.[q.id];
+    if (!r || !EDGES.includes(r.edge) || !(r.note?.length >= 40)) where(`read "${q.id}" missing, bad edge or too thin`);
+  }
+  for (const l of d.lanes ?? []) if (!ROLES.includes(l.role) || !EDGES.includes(l.edge) || !(l.note?.length >= 40)) where(`lane ${l.role} bad`);
+  for (const c of d.callouts ?? [])
+    if (!['us', 'them'].includes(c.side) || (c.role && !ROLES.includes(c.role)) || !c.label || !(c.text?.length >= 40)) where(`callout "${c.label}" bad`);
+  if (!(d.plan?.length >= 3)) where('needs 3+ plan steps');
+  if (!d.patterns?.length) where('needs at least one pattern');
+  for (const p of d.patterns ?? []) {
+    if (!patternIds.has(p.id)) where(`unknown pattern "${p.id}"`);
+    if (!(p.note?.length >= 12)) where(`pattern ${p.id} note too thin`);
+    usedPatterns.add(p.id);
+  }
+}
+for (const id of patternIds) if (!usedPatterns.has(id)) errors.push(`drafts.json pattern ${id}: not used by any draft`);
+
 if (errors.length) {
   console.error(`Matchup data errors:\n  ${errors.join('\n  ')}`);
   process.exit(1);
 }
-console.log(`Matchup data OK (${ratings.size} matchups, ${classRatings.size} class pairs, ${lanePairs} lane-type pairs).`);
+console.log(`Matchup data OK (${ratings.size} matchups, ${classRatings.size} class pairs, ${lanePairs} lane-type pairs, ${dr.drafts.length} drafts, ${patternIds.size} patterns).`);

@@ -1,0 +1,50 @@
+name: 5v5 draft read
+description: Share a loading screen and your read of it for the Draft Reads page.
+title: "Draft: <your team> vs <enemy team>"
+labels: ["draft-read"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste the loading screen (both teams) and answer what you can. Short answers are fine; we'll write it up in the site's format and file it under matching patterns.
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Loading screen
+      description: Drag in one or more screenshots showing both teams.
+    validations:
+      required: true
+  - type: input
+    id: your-team
+    attributes:
+      label: Your team (Baron, Jungle, Mid, Dragon, Support)
+      placeholder: Malphite, Pantheon, Hwei, Twitch, Milio
+    validations:
+      required: true
+  - type: input
+    id: enemy-team
+    attributes:
+      label: Enemy team (Baron, Jungle, Mid, Dragon, Support)
+      placeholder: Tryndamere, Evelynn, Galio, Kai'Sa, Senna
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your role
+      options: [Baron, Jungle, Mid, Dragon, Support]
+  - type: textarea
+    id: read
+    attributes:
+      label: Your read
+      description: 5v5 fight, wave clear, siege, lane priority, stronger side. Who wins each, and why?
+  - type: textarea
+    id: callouts
+    attributes:
+      label: Callouts
+      description: Anything that stood out, like "no frontliner", "almost global ult" or "farm and scale".
+  - type: input
+    id: result
+    attributes:
+      label: Result (optional)
+      placeholder: Won in 18 minutes off a top-side lead

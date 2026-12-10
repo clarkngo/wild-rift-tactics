@@ -1,0 +1,443 @@
+{
+  "questions": [
+    {
+      "id": "fight",
+      "name": "5v5 fight",
+      "ask": "If both teams group up and fight front to back, who wins?"
+    },
+    {
+      "id": "waveclear",
+      "name": "Wave clear",
+      "ask": "Who can clear a wave fast and safely, so they can hold towers and move first?"
+    },
+    {
+      "id": "siege",
+      "name": "Siege",
+      "ask": "Who can chip a tower or a grouped team from long range without committing?"
+    },
+    {
+      "id": "priority",
+      "name": "Lane priority",
+      "ask": "Which lanes can push first, so their jungler gets help at scuttles and objectives?"
+    },
+    {
+      "id": "laning",
+      "name": "Stronger side",
+      "ask": "Which side of the map wins lane early, and where should the jungler play?"
+    }
+  ],
+  "groups": [
+    "Comp gaps",
+    "Win conditions",
+    "Map threats",
+    "Lane setups"
+  ],
+  "patterns": [
+    {
+      "id": "no-frontline",
+      "name": "No frontline",
+      "group": "Comp gaps",
+      "spot": "None of your five can stand in front, soak crowd control and keep the enemy off your carries: you have assassins, skirmishers, mages, marksmen and enchanters but no tank or bruiser.",
+      "plan": [
+        "Don't take front-to-back fights in open lanes; you have nobody to start or absorb them.",
+        "Fight in jungle chokes, from the side, or right after their engage tool is used.",
+        "Look for picks with a numbers advantage before objectives instead of 5v5s on them.",
+        "Have your skirmisher buy one defensive item early so someone can survive the first rotation of crowd control."
+      ]
+    },
+    {
+      "id": "win-early",
+      "name": "An even 5v5 loses: win early",
+      "group": "Win conditions",
+      "spot": "The enemy has more scaling or a better late team fight. If the game reaches the late game even, you lose.",
+      "plan": [
+        "Pick one strong side and play around it from the first minute: invades, early ganks, first tower.",
+        "Turn every lead into towers and dragons; kills alone don't end games.",
+        "Avoid trading objectives across the map; contest so they can't stall for their scaling.",
+        "If you fall behind, stop forcing even fights and look for picks on their scaling carries."
+      ]
+    },
+    {
+      "id": "farm-and-scale",
+      "name": "Farm and scale",
+      "group": "Win conditions",
+      "spot": "Your carry outscales their lane but loses the early trades. Their job is to reach items, not to win lane.",
+      "plan": [
+        "The carry gives up contested last-hits instead of health and farms under tower when needed.",
+        "The team plays for the other side of the map so the carry isn't the one being ganked.",
+        "Don't fight before the carry's item spikes unless the fight is free.",
+        "Once the carry is online, group around them and force objectives."
+      ]
+    },
+    {
+      "id": "enemy-low-lockdown",
+      "name": "Enemy can't lock down your carry",
+      "group": "Win conditions",
+      "spot": "The enemy has little reliable hard crowd control that reaches your backline, so a late-game carry is hard for them to stop once it has items.",
+      "plan": [
+        "Play the long game: you are the team that wants the game to go late.",
+        "Track their few crowd-control spells and fight right after they're used.",
+        "Expect them to split-push or force early fights instead; answer the split rather than chasing kills."
+      ]
+    },
+    {
+      "id": "fast-map-reach",
+      "name": "Long-range ult joins every fight",
+      "group": "Map threats",
+      "spot": "An enemy has an ult that crosses most of the map to land on or near an ally (Galio, Pantheon). A 2v2 or a side-lane dive turns into a 3v2.",
+      "plan": [
+        "Before you dive a side lane, check where that champion is and whether their ult is up.",
+        "Force fights right after it's been used: the cooldown is long.",
+        "If your team has one too, use it to answer theirs rather than to start fights."
+      ]
+    },
+    {
+      "id": "split-pusher",
+      "name": "Enemy split-pusher",
+      "group": "Map threats",
+      "spot": "One enemy wants to be alone in a side lane and pull two of you away from the group (Tryndamere, Fiora, Jax).",
+      "plan": [
+        "Send the one player who can hold them, ideally the champion who wins that lane, and fight 4v4 elsewhere.",
+        "Push the other side and start objectives when the split-pusher is far from them.",
+        "Don't send three people to catch them; they're often bait for an objective."
+      ]
+    },
+    {
+      "id": "two-marksman-bot",
+      "name": "Two marksmen in bot lane",
+      "group": "Lane setups",
+      "spot": "The enemy runs a marksman with a ranged damage support like Senna: a lot of poke and range, but no hard engage early.",
+      "plan": [
+        "Don't stand in auto range to trade; they win poke wars over time.",
+        "Farm under tower when needed and let your jungler use their lack of escapes.",
+        "A hard engage or a dive catches them; they have little to peel each other with."
+      ]
+    }
+  ],
+  "drafts": [
+    {
+      "id": "twitch-into-kaisa-senna",
+      "title": "Twitch scaling into a split-push Tryndamere comp",
+      "added": "2026-12-10",
+      "patch": "7.3",
+      "reviewed": false,
+      "confidence": "low",
+      "you": "dragon",
+      "summary": "A balanced comp with a strong Baron lane and early jungler against an enemy with a split-pusher, long-range poke bot and Galio's ult that turns side-lane fights. Win the Baron side early, let Twitch farm, and fight once his items are in.",
+      "us": [
+        {
+          "role": "baron",
+          "name": "Malphite",
+          "img": "Malphite"
+        },
+        {
+          "role": "jungle",
+          "name": "Pantheon",
+          "img": "Pantheon"
+        },
+        {
+          "role": "mid",
+          "name": "Hwei",
+          "img": "Hwei"
+        },
+        {
+          "role": "dragon",
+          "name": "Twitch",
+          "img": "Twitch"
+        },
+        {
+          "role": "support",
+          "name": "Milio",
+          "img": "Milio"
+        }
+      ],
+      "them": [
+        {
+          "role": "baron",
+          "name": "Tryndamere",
+          "img": "Tryndamere"
+        },
+        {
+          "role": "jungle",
+          "name": "Evelynn",
+          "img": "Evelynn"
+        },
+        {
+          "role": "mid",
+          "name": "Galio",
+          "img": "Galio"
+        },
+        {
+          "role": "dragon",
+          "name": "Kai'Sa",
+          "img": "Kaisa"
+        },
+        {
+          "role": "support",
+          "name": "Senna",
+          "img": "Senna"
+        }
+      ],
+      "reads": {
+        "fight": {
+          "edge": "us",
+          "note": "Malphite's ult starts the fight and Hwei follows up from range, while Twitch and Milio scale. Their fight depends on Galio's ult landing on a diver."
+        },
+        "waveclear": {
+          "edge": "us",
+          "note": "Hwei clears from range, and Twitch can clear with his poison once he has items. Galio is fine at it, but Tryndamere is usually away in a side lane."
+        },
+        "siege": {
+          "edge": "even",
+          "note": "Hwei and Senna both poke from very long range. Neither team can take a tower for free."
+        },
+        "priority": {
+          "edge": "us",
+          "note": "Malphite holds Tryndamere and Hwei pushes Galio, so Pantheon gets help at early fights in the river."
+        },
+        "laning": {
+          "edge": "us",
+          "note": "The Baron side is ours: Malphite beats Tryndamere and Pantheon is stronger than Evelynn before her camouflage at level 5. Bot lane is theirs."
+        }
+      },
+      "lanes": [
+        {
+          "role": "baron",
+          "edge": "us",
+          "note": "Malphite's armor and E attack-speed slow shut down Tryndamere's auto attacks; Q poke chips him from range."
+        },
+        {
+          "role": "jungle",
+          "edge": "us",
+          "note": "Pantheon wants to fight early. Evelynn is weak until level 5, when Demon Shade gives her camouflage, so invade and gank before then."
+        },
+        {
+          "role": "mid",
+          "edge": "even",
+          "note": "Hwei out-pokes Galio but has to respect his engage; Galio's job is to roam with his ult anyway."
+        },
+        {
+          "role": "dragon",
+          "edge": "them",
+          "note": "Kai'Sa with Senna out-ranges and out-trades Twitch early. Twitch farms and waits for items."
+        }
+      ],
+      "callouts": [
+        {
+          "side": "them",
+          "role": "mid",
+          "label": "Long-range ult",
+          "text": "Galio's ult lands on an ally from far away and shields allies near the landing spot, so any fight in a side lane can become a 3v2."
+        },
+        {
+          "side": "them",
+          "role": "baron",
+          "label": "Split-pusher",
+          "text": "Tryndamere will split-push all game. Malphite is the right answer: he wins that duel."
+        },
+        {
+          "side": "us",
+          "role": "dragon",
+          "label": "Farm and scale",
+          "text": "Twitch loses lane to two ranged damage dealers. Farm, avoid poke and wait for items."
+        },
+        {
+          "side": "them",
+          "role": "dragon",
+          "label": "Two marksmen",
+          "text": "Kai'Sa and Senna give them poke and late damage but little peel. A Malphite or Pantheon engage on them is hard to escape."
+        },
+        {
+          "side": "them",
+          "label": "Late lockdown is thin",
+          "text": "Their crowd control is mostly Galio's taunt and Evelynn's charm; once those are used, little stops a fed Twitch."
+        }
+      ],
+      "plan": [
+        "Levels 1–4: Pantheon plays the Baron side with Malphite and invades Evelynn before she has camouflage.",
+        "Bot lane gives up trades. Twitch farms under tower if needed, and the jungler doesn't spend early ganks there.",
+        "Track Galio. When he roams or uses his ult, push mid and take the objective on the other side.",
+        "Send Malphite to hold Tryndamere's split push; the other four fight Galio, Evelynn, Kai'Sa and Senna.",
+        "Once Twitch has his core items, group, start fights with Malphite's ult and let Twitch clean up."
+      ],
+      "patterns": [
+        {
+          "id": "farm-and-scale",
+          "note": "Twitch's job in lane is to survive and farm against Kai'Sa and Senna."
+        },
+        {
+          "id": "fast-map-reach",
+          "note": "Galio's ult. Our Pantheon ult can answer it."
+        },
+        {
+          "id": "split-pusher",
+          "note": "Tryndamere; Malphite holds him."
+        },
+        {
+          "id": "two-marksman-bot",
+          "note": "Kai'Sa with Senna."
+        },
+        {
+          "id": "enemy-low-lockdown",
+          "note": "Little crowd control beyond Galio's taunt and Evelynn's charm to stop Twitch late."
+        }
+      ],
+      "source": {
+        "label": "Draft breakdown video (screenshots)"
+      }
+    },
+    {
+      "id": "akali-gwen-no-frontline",
+      "title": "No-frontline dive comp against Kayle and Twitch",
+      "added": "2026-12-10",
+      "patch": "7.3",
+      "reviewed": false,
+      "confidence": "low",
+      "you": "dragon",
+      "summary": "Our team is all damage with no frontline, against a team with Amumu engage and two strong late-game carries in Kayle and Twitch with Lulu. An even 5v5 later loses, so win through the top side early and end before they scale.",
+      "us": [
+        {
+          "role": "baron",
+          "name": "Akali",
+          "img": "Akali"
+        },
+        {
+          "role": "jungle",
+          "name": "Gwen",
+          "img": "Gwen"
+        },
+        {
+          "role": "mid",
+          "name": "Norra",
+          "img": "Norra"
+        },
+        {
+          "role": "dragon",
+          "name": "Kai'Sa",
+          "img": "Kaisa"
+        },
+        {
+          "role": "support",
+          "name": "Nami",
+          "img": "Nami"
+        }
+      ],
+      "them": [
+        {
+          "role": "baron",
+          "name": "Kayle",
+          "img": "Kayle"
+        },
+        {
+          "role": "jungle",
+          "name": "Amumu",
+          "img": "Amumu"
+        },
+        {
+          "role": "mid",
+          "name": "Ahri",
+          "img": "Ahri"
+        },
+        {
+          "role": "dragon",
+          "name": "Twitch",
+          "img": "Twitch"
+        },
+        {
+          "role": "support",
+          "name": "Lulu",
+          "img": "Lulu"
+        }
+      ],
+      "reads": {
+        "fight": {
+          "edge": "them",
+          "note": "Amumu's ult starts the fight, Ahri's charm follows, and Lulu keeps Kayle and Twitch alive. We have nobody to stand in front."
+        },
+        "waveclear": {
+          "edge": "even",
+          "note": "Norra and Ahri both clear well. Kayle clears much better once she is ranged at level 5."
+        },
+        "siege": {
+          "edge": "them",
+          "note": "Norra pokes from long range early, but late Kayle and Twitch take towers faster than we can defend them."
+        },
+        "priority": {
+          "edge": "us",
+          "note": "Akali pushes Kayle in, mid is even, and Gwen can't contest Amumu early, so priority comes from the top side only."
+        },
+        "laning": {
+          "edge": "us",
+          "note": "Top is our strong side: Akali bullies a melee Kayle. Jungle is theirs and mid is even."
+        }
+      },
+      "lanes": [
+        {
+          "role": "baron",
+          "edge": "us",
+          "note": "Kayle is melee until level 5 and weak before it. Akali should zone her and look for a kill before Kayle turns ranged."
+        },
+        {
+          "role": "jungle",
+          "edge": "them",
+          "note": "Gwen needs items to fight. Amumu's ganks with his Q and ult are stronger early, so Gwen farms and plays near Akali."
+        },
+        {
+          "role": "mid",
+          "edge": "even",
+          "note": "Norra's portals and Ahri's charm both punish mistakes; whoever lands their crowd control first wins trades."
+        },
+        {
+          "role": "dragon",
+          "edge": "even",
+          "note": "Kai'Sa with Nami can poke Twitch early, but Lulu's polymorph and shields stop easy kills."
+        }
+      ],
+      "callouts": [
+        {
+          "side": "us",
+          "role": "baron",
+          "label": "Wins early",
+          "text": "Akali beats Kayle before Kayle's level 5 range. This is our lead to build on."
+        },
+        {
+          "side": "us",
+          "role": "jungle",
+          "label": "Needs to scale",
+          "text": "Gwen loses early fights to Amumu. She should farm and follow Akali's lead, not invade."
+        },
+        {
+          "side": "us",
+          "label": "No frontliner",
+          "text": "Akali, Gwen, Norra, Kai'Sa and Nami: nobody can soak Amumu's ult for the team."
+        },
+        {
+          "side": "them",
+          "role": "baron",
+          "label": "Scales hard",
+          "text": "Kayle turns ranged at level 5 and gets much stronger at levels 9 and 13. With Twitch and Lulu, their late game beats ours."
+        }
+      ],
+      "plan": [
+        "Gwen plays top: help Akali kill Kayle early, then take the herald and first tower on that side.",
+        "Mid and bot don't force fights; hold even and give Gwen time to farm.",
+        "Don't fight Amumu straight on. Fight after his ult is used, or spread out so it can't hit three of us.",
+        "Akali takes the lead into a split push and dives Twitch once Lulu's polymorph is used.",
+        "End before Kayle and Twitch hit their late spikes; trade kills for towers and dragons."
+      ],
+      "patterns": [
+        {
+          "id": "no-frontline",
+          "note": "Akali, Gwen, Norra, Kai'Sa and Nami: no tank or bruiser."
+        },
+        {
+          "id": "win-early",
+          "note": "Kayle, Twitch and Lulu win the late game, so the top-side lead has to end the game."
+        }
+      ],
+      "source": {
+        "label": "Draft breakdown video (screenshots)"
+      }
+    }
+  ]
+}
