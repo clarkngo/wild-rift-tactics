@@ -596,3 +596,18 @@ html.light .gh-star { fill: #b8860b; }
 .dr-callouts p { margin: 4px 0 0; }
 .dr-side-us { --side: var(--good); }
 .dr-side-them { --side: var(--bad); }
+
+/* Highlights */
+.hl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.hl-clip { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); overflow: hidden; scroll-margin-top: 100px; }
+.hl-play, .hl-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; background: #000; }
+.hl-play { position: relative; cursor: pointer; }
+.hl-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hl-play:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.hl-icon { position: absolute; inset: 0; margin: auto; width: 60px; height: 42px; border-radius: 12px; background: rgb(0 0 0 / 0.7); transition: background 0.15s; }
+.hl-icon::after { content: ''; position: absolute; inset: 0; margin: auto; width: 0; height: 0; border-style: solid; border-width: 10px 0 10px 17px; border-color: transparent transparent transparent #fff; transform: translateX(2px); }
+.hl-play:hover .hl-icon, .hl-play:focus-visible .hl-icon { background: #e33; }
+.hl-meta { display: grid; gap: 2px; padding: 10px 12px 12px; }
+.hl-meta small { color: var(--muted); }
+.hl-links { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 14px; }
+.filter small { opacity: 0.7; }
