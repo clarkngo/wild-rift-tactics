@@ -498,25 +498,24 @@ export const CARDS: StrategyCard[] = [
   {
     id: 'enchant-boots',
     category: 'items',
-    title: 'ENCHANT BOOTS TO COUNTER',
-    takeaway: 'STASIS: BURST. QUICKSILVER: CC',
-    summary: 'In Wild Rift, boots can be upgraded with an enchant that adds an active effect. Pick the one that answers the enemy\'s biggest threat to you, usually once your core items are done.',
+    title: 'PICK BOOTS TO COUNTER',
+    takeaway: 'STEELCAPS: AD. MERCURY: AP+CC',
+    summary: 'Boot enchants (Stasis, Quicksilver and the rest) were removed in Wild Rift patch 7.2, so your boots themselves are the counter. Pick them for whoever is actually hurting you, and switch if the threat changes.',
     tips: [
-      'Stasis: a few seconds of invulnerability, but you cannot act. Use it to survive assassins and big burst.',
-      'Quicksilver: removes crowd control on you. Take it against stuns and knock-ups that lock you down.',
-      'Both have long cooldowns; save the active for the moment that would otherwise kill you.',
+      'Plated Steelcaps: armor, HP and less damage from basic attacks. Take it into auto-attackers like Darius, Jax or a fed marksman.',
+      'Mercury\'s Treads: magic resist, HP and 30% tenacity, so stuns and slows end sooner. Take it into mages and heavy crowd control.',
+      'Damage boots are fine when nobody is threatening you; defensive boots matter most when one champion keeps killing you.',
     ],
     scene: () =>
-      text('STASIS', 14, 14, C.ward)
-      + scaled(2, 22, 26, champ(0, 0, 'ally'))
-      + show(rect(21, 25, 12, 16, C.ward + '99'), [0, 1, 1, 0], 3)
-      + show(burst(36, 30, C.enemy) + burst(14, 34, C.enemy), [0, 1, 1, 0], 3)
-      + show(text('SAFE', 18, 48, C.green), [0, 0, 1, 1], 3)
+      text('STEELCAPS', 6, 14, C.ward)
+      + scaled(2, 22, 29, champ(0, 0, 'ally'))
+      + show(burst(36, 33, C.enemy) + burst(14, 37, C.enemy), [0, 1, 1, 0], 3)
+      + show(text('TANKY', 14, 48, C.green), [0, 0, 1, 1], 3)
       + rect(63, 14, 1, 40, '#26324d')
-      + text('QUICKSILVER', 74, 14, C.white)
-      + scaled(2, 90, 26, champ(0, 0, 'ally'))
-      + show(stun(92, 18), [1, 1, 0, 0], 3)
-      + show(text('FREE', 88, 48, C.green), [0, 0, 1, 1], 3),
+      + text('MERCURY', 82, 14, C.white)
+      + scaled(2, 90, 29, champ(0, 0, 'ally'))
+      + show(stun(92, 22), [1, 1, 0, 0], 3)
+      + show(text('SHORT', 86, 48, C.green), [0, 0, 1, 1], 3),
   },
   {
     id: 'buy-what-they-deal',
