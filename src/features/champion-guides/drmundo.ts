@@ -1,0 +1,267 @@
+import type { Guide } from './types';
+
+/**
+ * Dr. Mundo (Baron lane juggernaut). Kit, item and rune names checked on 27 Dec 2026 against the
+ * Wild Rift wiki (WR: pages). Spirit Visage was removed in 7.0 and the Stoneplate enchant in 7.2,
+ * so neither is recommended. Quicksilver and other boot enchants weren't confirmed, so the guide
+ * doesn't name one. Lane ratings mirror src/features/baron-matchups/data/drmundo.json.
+ */
+export const drmundo: Guide = {
+  id: 'drmundo',
+  name: 'Dr. Mundo',
+  img: 'DrMundo',
+  role: 'Baron lane juggernaut',
+  patch: '7.3',
+  reviewed: false,
+  summary:
+    'A health-cost juggernaut whose damage and healing grow with bonus HP. Weak at levels 1–3, very hard to kill once he has two HP items and his level 5 ult. Itemizing well is most of the champion: build HP first, then pick armor, magic resist or anti-heal based on who is actually hitting you.',
+  kit: [
+    { key: 'Passive', name: 'Goes Where He Pleases', text: 'Extra HP regen. Every so often he ignores the next immobilize; when that happens he pays a little current HP and drops a canister. Walk over it to heal and shorten the cooldown. Enemies can walk over it to destroy it.' },
+    { key: 'Q', name: 'Infected Bonesaw', text: 'Costs HP. Thrown cleaver that deals magic damage based on the target’s current HP and slows. Hitting refunds part of the cost, and all of it on a champion or monster.' },
+    { key: 'W', name: 'Heart Zapper', text: 'Costs current HP. Damages enemies around you over a few seconds and stores part of the damage you take as grey health. Recast to detonate; hitting a champion or large monster heals back much more of the grey health.' },
+    { key: 'E', name: 'Blunt Force Trauma', text: 'Passive bonus AD that rises as your HP drops. Active: your next attack resets the attack timer, deals bonus damage based on missing HP, and knocks back small units it kills into enemies behind them.' },
+    { key: 'R', name: 'Maximum Dosage', text: 'Unlocks at level 5. For 10 seconds: base HP based on missing HP, bonus AD from bonus HP, bonus move speed, and a large share of max HP regenerated over the duration.' },
+  ],
+  items: [
+    {
+      name: 'Heartsteel',
+      slot: 'core',
+      when: 'First item in most games',
+      why: 'Big HP, ability haste and regen, and every charged hit on a champion adds permanent HP. Your W, E and R all scale with bonus HP, so it raises your damage and your healing.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Sunfire Aegis',
+      slot: 'core',
+      when: 'First or second; first if you need wave clear or face melee',
+      why: 'HP and armor plus a damage aura that scales with bonus HP. Helps you push under-tower waves and keeps damaging while you run at people with R.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Titanic Hydra',
+      slot: 'core',
+      when: 'Second or third when the enemy has squishy carries',
+      why: 'HP and AD, and its cleave adds damage to your attacks and hits everything in a cone. Pairs with E’s attack reset for fast wave clear and real damage in fights.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Plated Steelcaps',
+      slot: 'boots',
+      when: 'Default; always into auto-attackers (Darius, Jax, Vayne)',
+      why: 'HP, armor and regen, and less damage from champion basic attacks.',
+      confidence: 'high',
+    },
+    {
+      name: 'Mercury’s Treads',
+      slot: 'boots',
+      when: 'Into AP lanes (Teemo, Kennen, Gwen, Mordekaiser) or lots of crowd control',
+      why: 'HP, magic resist and 30% tenacity. Your passive only blocks one immobilize, so tenacity covers the rest.',
+      confidence: 'high',
+    },
+    {
+      name: 'Bramble Vest → Thornmail',
+      slot: 'situational',
+      when: 'Early into healers (Darius, Aatrox, Fiora) or auto-attack teams',
+      why: 'Bramble Vest is cheap armor that applies Grievous Wounds to champions who hit you. Finish Thornmail later for more armor and HP.',
+      confidence: 'high',
+    },
+    {
+      name: 'Force of Nature',
+      slot: 'situational',
+      when: 'Into mages and AP damage over time',
+      why: 'HP and magic resist, and taking ability damage stacks even more magic resist and move speed.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Kaenic Rookern',
+      slot: 'situational',
+      when: 'Into AP poke and burst',
+      why: 'HP, magic resist and regen, plus a magic shield that comes back after you avoid magic damage for a while. Strong against burst that lands first.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Amaranth’s Twinguard',
+      slot: 'situational',
+      when: 'Mixed damage or heavy CC; long team fights',
+      why: 'HP, armor and magic resist together. After a few seconds of fighting champions you get tenacity and even more armor and magic resist.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Randuin’s Omen',
+      slot: 'situational',
+      when: 'Into crit marksmen and crit Yasuo or Yone',
+      why: 'Lots of armor and HP, and takes 30% less damage from critical strikes.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Dead Man’s Plate',
+      slot: 'situational',
+      when: 'Into AD teams you need to catch, or to run at kiting carries',
+      why: 'HP, armor and move speed; moving builds momentum that empowers and slows with your next hit.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Warmog’s Armor',
+      slot: 'situational',
+      when: 'Late, into poke and siege comps',
+      why: 'Huge HP; with enough bonus HP it regenerates you to full quickly after a few seconds of not taking damage, so poke stops working.',
+      confidence: 'medium',
+    },
+    {
+      name: 'Mantle of the Twelfth Hour',
+      slot: 'situational',
+      when: 'Into burst that drops you before R can heal',
+      why: 'HP and haste; when you fall low it gives bonus HP, tenacity, speed and a heal. It buys the seconds you need to press R.',
+      confidence: 'low',
+    },
+    {
+      name: 'Sterak’s Gage',
+      slot: 'situational',
+      when: 'When you are the main frontline damage and get focused',
+      why: 'HP, tenacity and bonus AD, plus a big shield when you drop low. Only one Lifeline item counts, so don’t pair it with Mantle.',
+      confidence: 'low',
+    },
+  ],
+  planLabel: 'Build',
+  lanesNote:
+    'Grouped by the kind of Baron laner you face. Easy, even or hard is from Mundo’s point of view and mirrors the Baron matchup data. Mundo is weak at levels 1–3 in nearly every lane; the build is what turns it.',
+  lanes: [
+    {
+      id: 'ranged',
+      name: 'Ranged tops',
+      examples: 'Vayne, Teemo, Kennen, Jayce',
+      confidence: 'medium',
+      rating: 'bad',
+      plan: 'Steelcaps into Vayne or Jayce, Mercury’s into Teemo or Kennen. Rush Heartsteel for HP and regen, then Randuin’s Omen into crit Vayne or Force of Nature into AP poke.',
+      tips: [
+        'Last-hit with Q from range so you don’t have to walk into their autos. A Q that hits the champion instead refunds its whole cost.',
+        'Don’t chase at levels 1–3. Farm under poke, use passive regen and W grey health, and back when you’re low instead of trading.',
+        'Vayne’s W deals true damage based on max HP, so pure HP stacking feeds her. Mix in armor and keep your R for when she commits.',
+        'At 5, R plus its move speed is how you finally reach them. Use it when they overstep, not just to survive poke.',
+        'Ask your jungler to gank: ranged tops have weak escapes once their dash or flash is down, and your Q slow lets the jungler reach them.',
+      ],
+    },
+    {
+      id: 'skirmisher',
+      name: 'Skirmishers',
+      examples: 'Fiora, Irelia, Jax, Yasuo, Gwen',
+      confidence: 'medium',
+      rating: 'bad',
+      plan: 'Steelcaps into Jax, Irelia or Yasuo; Mercury’s into Gwen. Bramble Vest early into Fiora or Irelia healing, then Heartsteel or Sunfire. Amaranth’s Twinguard for long fights.',
+      tips: [
+        'They win short trades and their damage ignores HP (Fiora true damage, Gwen %HP magic). Don’t trade when their main ability is up.',
+        'Hold your passive in mind: it eats only one immobilize, so Jax’s stun or Irelia’s stun after the first one still lands.',
+        'Use auto, E, auto when they dash in to last-hit; E resets your attack and hits harder the lower you are.',
+        'Don’t take extended fights before level 5. With R up, fight when they’ve used their dash or parry.',
+        'Give up plates if you need to. A Mundo with two items still matters in team fights; a dead one doesn’t.',
+      ],
+    },
+    {
+      id: 'juggernaut',
+      name: 'Juggernauts',
+      examples: 'Darius, Garen, Mordekaiser, Sett',
+      confidence: 'medium',
+      rating: 'bad',
+      plan: 'Steelcaps into Darius, Garen or Sett; Mercury’s into Mordekaiser. Bramble Vest first into Darius, then Heartsteel and Thornmail.',
+      tips: [
+        'They out-damage you at levels 1–3. Q them when they walk up to farm and walk away; never stand in a long trade early.',
+        'Into Darius, leave before he builds five bleed stacks and don’t let him hit the outer edge of his Q on you.',
+        'Pre-build anti-heal: Bramble Vest cuts Darius’s Q healing and Mordekaiser’s W.',
+        'At 5, press R at around half HP, not at 10%. Its base HP scales with missing HP, but they can kill you before the regen lands.',
+        'They have no dash. Freeze the wave near your tower and use Q to farm safely; ask for ganks when they overextend.',
+      ],
+    },
+    {
+      id: 'tank',
+      name: 'Tanks',
+      examples: 'Malphite, Ornn, Sion, Cho’Gath',
+      confidence: 'medium',
+      rating: 'neutral',
+      plan: 'Steelcaps into Malphite, Ornn or Sion; Mercury’s into Cho’Gath. Heartsteel first (big HP targets give it value), then Titanic Hydra for damage.',
+      tips: [
+        'Q deals damage based on current HP, so it hits tanks hard. Spam it on them when you can afford the HP.',
+        'Neither of you kills the other early. Farm, out-sustain with passive regen, and take plates when they back.',
+        'Their ultimate is a big engage for team fights. Stay near your carries and run at their backline with R after they use it.',
+        'Black Cleaver is an option late into stacked armor, but most games Hydra plus Heartsteel is enough.',
+      ],
+    },
+  ],
+  teams: [
+    {
+      id: 'ad-heavy',
+      name: 'Heavy AD or auto-attack teams',
+      build: 'Plated Steelcaps, Sunfire Aegis, Thornmail; Randuin’s Omen into crit, Dead Man’s Plate to reach carries.',
+      tips: [
+        'Stack armor before HP: HP alone melts to attack-speed carries.',
+        'Thornmail applies Grievous Wounds to anyone who autos you, so it also cuts life steal.',
+        'Walk at the backline with R and let the marksman decide whether to hit you or run.',
+      ],
+    },
+    {
+      id: 'ap-heavy',
+      name: 'Heavy AP or mage teams',
+      build: 'Mercury’s Treads, Heartsteel, Force of Nature; Kaenic Rookern into burst.',
+      tips: [
+        'Magic resist plus HP; Force of Nature gets stronger the more abilities hit you.',
+        'Wait for their key spells (stuns, roots) to go on cooldown, then R and walk forward.',
+        'Your passive blocks the first immobilize: walk over the canister for the heal.',
+      ],
+    },
+    {
+      id: 'cc-heavy',
+      name: 'Lots of crowd control',
+      build: 'Mercury’s Treads, Amaranth’s Twinguard; Sterak’s Gage if they still lock you down.',
+      tips: [
+        'Your passive handles one stun; tenacity handles the rest. Mercury’s gives 30%, Twinguard more once you’re in a fight.',
+        'Bait the first CC with the passive before you press R, so R isn’t wasted while you can’t move.',
+      ],
+    },
+    {
+      id: 'healing',
+      name: 'Healers and life steal',
+      build: 'Bramble Vest early, Thornmail by your third item.',
+      tips: [
+        'Bramble Vest applies Grievous Wounds when champions hit you or you damage them. It’s the cheapest anti-heal you have.',
+        'Into heavy healing, get it before your second core item rather than after.',
+      ],
+    },
+    {
+      id: 'true-damage',
+      name: 'True damage and %HP damage',
+      build: 'Amaranth’s Twinguard and resist items over raw HP; skip Warmog’s.',
+      tips: [
+        'Vayne, Fiora and Gwen get stronger the more HP you buy. Balance HP with armor or magic resist.',
+        'Fight them only with R up; its regen is what outlasts %HP damage.',
+      ],
+    },
+    {
+      id: 'poke',
+      name: 'Poke and siege',
+      build: 'Heartsteel, then Warmog’s Armor once you have lots of bonus HP; Kaenic Rookern into AP poke.',
+      tips: [
+        'Warmog’s refills you between poke rounds once you have enough bonus HP, so siege fails against you.',
+        'Your Q is long-range poke too: answer their poke with cleavers instead of walking in.',
+        'Engage only when your team can follow; a lone Mundo diving into poke just gets kited.',
+      ],
+    },
+  ],
+  builds: [
+    'Runes: Grasp of the Undying keystone with Second Wind and Overgrowth (the Wild Rift wiki’s default Mundo loadout also has Nullifying Orb and Last Stand). Conqueror is the other option when you want to win long fights in lane.',
+    'Summoner spells: Flash and Ignite.',
+    'Default order: boots, Heartsteel, Sunfire Aegis, then situational items from the list above.',
+    'Pick boots based on who hits you in lane, then switch the late items based on the enemy team.',
+    'Spirit Visage was removed in patch 7.0 and the Stoneplate enchant in 7.2. Older guides that list them are out of date.',
+  ],
+  remember: [
+    'Levels 1–3 are your weakest: farm with Q and don’t trade.',
+    'Press R at about half HP, not at the last second.',
+    'Your passive blocks one immobilize; pick up the canister for the heal.',
+    'HP first, then armor or magic resist based on who is hitting you.',
+    'Buy Bramble Vest early into any healer.',
+  ],
+  sources: [
+    { label: 'Wild Rift wiki: Dr. Mundo', url: 'https://wiki.leagueoflegends.com/en-us/WR:Dr._Mundo' },
+    { label: 'Wild Rift wiki: runes', url: 'https://wiki.leagueoflegends.com/en-us/WR:Rune' },
+    { label: 'Wild Rift: Dr. Mundo', url: 'https://wildrift.leagueoflegends.com/en-sg/champions/dr-mundo/' },
+  ],
+};
