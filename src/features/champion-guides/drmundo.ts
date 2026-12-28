@@ -208,6 +208,18 @@ export const drmundo: Guide = {
       ],
     },
     {
+      id: 'mixed',
+      name: 'Mixed damage (AP laner, fed AD carry)',
+      build: 'Mercury’s Treads, Heartsteel, Force of Nature, Thornmail, then Amaranth’s Twinguard (Kaenic Rookern if AP burst is what kills you).',
+      tips: [
+        'Example: Mordekaiser in your lane, Brand mid or support, and a fed Kalista bot. Two of the three threats deal magic damage.',
+        'Build against the damage that hits you every fight first. Answer the fed carry with one armor item, not three: Thornmail for auto-attackers, then Twinguard for both resists.',
+        'Don’t skip Heartsteel for pure resists. Your W, E and R all scale with bonus HP, so without HP you survive but can’t heal back or deal damage.',
+        'Skip Frozen Heart on Mundo: about a third of its value is mana, which he doesn’t use.',
+        'Mordekaiser’s ult isn’t crowd control, so your passive won’t block it. Use R by about half HP inside it; nobody can help you there.',
+      ],
+    },
+    {
       id: 'cc-heavy',
       name: 'Lots of crowd control',
       build: 'Mercury’s Treads, Amaranth’s Twinguard; Sterak’s Gage if they still lock you down.',
