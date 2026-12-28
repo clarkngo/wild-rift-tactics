@@ -2,6 +2,7 @@ import type { Section } from '../../sections';
 import type { EnemyMatchups, Matchup, Rating } from './types';
 import { BARON_CHAMPIONS, championById } from '../../shared/champions';
 import { esc, portrait } from '../../shared/dom';
+import { guideUrl, hasGuide } from '../champion-guides';
 
 const ROUTE = 'baron-matchups';
 
@@ -109,6 +110,7 @@ function renderEnemy(app: HTMLElement, id: string) {
         <p>${esc(data.summary)}</p>
       </div>
     </section>
+    ${hasGuide(id) ? `<p class="matchup-link">Playing ${esc(enemy.name)} yourself? <a href="${guideUrl(id)}">Read the ${esc(enemy.name)} guide and build →</a></p>` : ''}
     <section class="threats">
       <h2>What ${esc(enemy.name)} wants to do</h2>
       <ul>${data.threats.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>

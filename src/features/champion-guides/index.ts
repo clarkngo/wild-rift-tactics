@@ -1,11 +1,16 @@
 import type { Section } from '../../sections';
 import type { Rating } from '../baron-matchups/types';
 import { esc, portrait } from '../../shared/dom';
-import type { Guide } from './types';
+import type { Guide, ItemChoice } from './types';
 import { smolder } from './smolder';
+import { drmundo } from './drmundo';
 
 const ROUTE = 'guides';
-const GUIDES: Guide[] = [smolder];
+const GUIDES: Guide[] = [smolder, drmundo];
+
+/** Whether a champion has a guide; lets other sections link to it. */
+export const hasGuide = (id: string) => GUIDES.some((g) => g.id === id);
+export const guideUrl = (id: string) => `#/${ROUTE}/${id}`;
 
 const RATING_LABEL: Record<Rating, string> = { good: 'Easy lane', neutral: 'Even lane', bad: 'Hard lane' };
 
@@ -23,10 +28,30 @@ function renderIndex(app: HTMLElement) {
     <div class="chips">${GUIDES.map((g) => `<a class="chip" href="#/${ROUTE}/${g.id}">${champ(g, 28)}${esc(g.name)} <small>${esc(g.role)}</small></a>`).join('')}</div>`;
 }
 
-function tierLadder(g: Guide) {
-  const max = g.tiers[g.tiers.length - 1].stacks;
+const SLOT_LABEL: Record<ItemChoice['slot'], string> = { core: 'Core', boots: 'Boots', situational: 'Situational' };
+
+function itemTable(items: ItemChoice[]) {
+  return (['core', 'boots', 'situational'] as const)
+    .map((slot) => {
+      const rows = items.filter((i) => i.slot === slot);
+      if (!rows.length) return '';
+      return `
+      <h3 class="cg-slot">${SLOT_LABEL[slot]}</h3>
+      <ul class="cg-items">${rows
+        .map(
+          (i) => `
+        <li><span class="cg-item-head"><strong>${esc(i.name)}</strong>${conf(i.confidence)}</span>
+          <span class="cg-when">${esc(i.when)}</span>${esc(i.why)}</li>`,
+        )
+        .join('')}</ul>`;
+    })
+    .join('');
+}
+
+function tierLadder(tiers: NonNullable<Guide['tiers']>) {
+  const max = tiers[tiers.length - 1].stacks;
   return `
-    <ol class="cg-tiers">${g.tiers
+    <ol class="cg-tiers">${tiers
       .map(
         (t) => `
       <li style="--fill:${Math.round((t.stacks / max) * 100)}%">
@@ -39,12 +64,13 @@ function tierLadder(g: Guide) {
 
 function renderGuide(app: HTMLElement, g: Guide) {
   const jumps = [
-    ['stacks', 'Stacking'],
-    ['plans', 'Stack plans'],
+    g.tiers && ['stacks', 'Stacking'],
+    g.plans && ['plans', 'Stack plans'],
+    g.items && ['items', 'Items'],
     ['lanes', 'Lane matchups'],
     ['teams', 'Team matchups'],
     ['build', 'Build'],
-  ];
+  ].filter((j): j is string[] => !!j);
   app.innerHTML = `
     <a class="back" href="#/${ROUTE}">← All guides</a>
     <section class="enemy">
@@ -62,12 +88,16 @@ function renderGuide(app: HTMLElement, g: Guide) {
       <dl class="cg-kit">${g.kit.map((k) => `<div><dt><span class="cg-key">${esc(k.key)}</span> ${esc(k.name)}</dt><dd>${esc(k.text)}</dd></div>`).join('')}</dl>
     </section>
 
-    <h2 class="section-title" id="stacks">How stacking works</h2>
-    ${tierLadder(g)}
-    <section class="threats">${list(g.stackRules)}</section>
+    ${
+      g.tiers
+        ? `<h2 class="section-title" id="stacks">How stacking works</h2>
+    ${tierLadder(g.tiers)}
+    <section class="threats">${list(g.stackRules ?? [])}</section>`
+        : ''
+    }
 
-    <h2 class="section-title" id="plans">Stack plans</h2>
-    ${g.plans
+    ${g.plans ? '<h2 class="section-title" id="plans">Stack plans</h2>' : ''}
+    ${(g.plans ?? [])
       .map(
         (p) => `
       <details class="matchup cg-plan" id="plan-${p.id}">
@@ -80,8 +110,15 @@ function renderGuide(app: HTMLElement, g: Guide) {
       )
       .join('')}
 
+    ${
+      g.items
+        ? `<h2 class="section-title" id="items">Items: what to buy and when</h2>
+    <section class="threats cg-itemize">${itemTable(g.items)}</section>`
+        : ''
+    }
+
     <h2 class="section-title" id="lanes">Lane matchups</h2>
-    <p class="loop-note">Grouped by the kind of bot lane you face. Easy, even or hard is from ${esc(g.name)}’s point of view.</p>
+    <p class="loop-note">${esc(g.lanesNote)}</p>
     ${g.lanes
       .map(
         (l) => `
@@ -91,7 +128,7 @@ function renderGuide(app: HTMLElement, g: Guide) {
             <span class="cg-meta"><span class="cg-rating">${RATING_LABEL[l.rating]}</span>${conf(l.confidence)}</span></span>
         </summary>
         <div class="matchup-body">
-          <p class="remember"><strong>Stack plan:</strong> ${esc(l.plan)}</p>
+          <p class="remember"><strong>${esc(g.planLabel ?? 'Stack plan')}:</strong> ${esc(l.plan)}</p>
           <h4>How to play it</h4>
           ${list(l.tips, 'ol')}
         </div>
@@ -105,7 +142,7 @@ function renderGuide(app: HTMLElement, g: Guide) {
         (t) => `
       <details class="matchup cg-plan" id="team-${t.id}">
         <summary><span class="matchup-name">${esc(t.name)}</span></summary>
-        <div class="matchup-body">${list(t.tips, 'ol')}</div>
+        <div class="matchup-body">${t.build ? `<p class="remember"><strong>Build:</strong> ${esc(t.build)}</p>` : ''}${list(t.tips, 'ol')}</div>
       </details>`,
       )
       .join('')}
@@ -126,7 +163,7 @@ export const championGuides: Section = {
   route: ROUTE,
   title: 'Champion Guides',
   navLabel: 'Guides',
-  description: 'Smolder and more: how to stack, which plan to use in each lane matchup, and how to play into different team comps.',
+  description: 'Smolder and Dr. Mundo: how to stack or itemize, what to do in each lane matchup, and how to play into different team comps.',
   render(app, [id, part]) {
     const g = GUIDES.find((x) => x.id === id);
     if (!id) return renderIndex(app);

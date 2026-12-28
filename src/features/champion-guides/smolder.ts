@@ -81,6 +81,7 @@ export const smolder: Guide = {
       confidence: 'medium',
     },
   ],
+  lanesNote: 'Grouped by the kind of bot lane you face. Easy, even or hard is from Smolder’s point of view.',
   lanes: [
     {
       id: 'engage',

@@ -15,7 +15,7 @@ export interface LaneMatchup {
   examples: string;
   confidence: Confidence;
   rating: Rating;
-  /** Which stacking plan to use. */
+  /** Which stacking plan (Smolder) or build path (Mundo) to use. */
   plan: string;
   tips: string[];
 }
@@ -23,7 +23,19 @@ export interface LaneMatchup {
 export interface TeamMatchup {
   id: string;
   name: string;
+  /** Optional one-line itemization for this comp. */
+  build?: string;
   tips: string[];
+}
+
+/** One item choice with when to buy it. Names must exist in the current Wild Rift shop. */
+export interface ItemChoice {
+  name: string;
+  slot: 'core' | 'boots' | 'situational';
+  /** When to buy it, e.g. "Into heavy AD and crit". */
+  when: string;
+  why: string;
+  confidence: Confidence;
 }
 
 export interface Guide {
@@ -36,9 +48,16 @@ export interface Guide {
   reviewed: boolean;
   summary: string;
   kit: { key: string; name: string; text: string }[];
-  tiers: { stacks: number; name: string; text: string }[];
-  stackRules: string[];
-  plans: StackPlan[];
+  /** Stacking champions only (e.g. Smolder). */
+  tiers?: { stacks: number; name: string; text: string }[];
+  stackRules?: string[];
+  plans?: StackPlan[];
+  /** Label for LaneMatchup.plan; defaults to "Stack plan". */
+  planLabel?: string;
+  /** Intro above the lane matchups. */
+  lanesNote: string;
+  /** Itemization table: core, boots and situational items. */
+  items?: ItemChoice[];
   lanes: LaneMatchup[];
   teams: TeamMatchup[];
   builds: string[];
