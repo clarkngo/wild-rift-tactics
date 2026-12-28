@@ -185,7 +185,7 @@ export const smolder: Guide = {
         'Stand behind your frontline. Divers want to reach you before your Q burn matters.',
         'Use E early to fly over a wall the moment a diver commits; it’s cancelled if you’re stunned first.',
         'W the diver to slow them, then Q them; each hit is a stack and buys time for your team.',
-        'Stasis Enchant on your boots gives you a second answer to an all-in.',
+        'Plated Steelcaps against AD divers, Mercury’s Treads against AP or heavy CC dive. (Boot enchants were removed in patch 7.2.)',
       ],
     },
     {
@@ -228,7 +228,7 @@ export const smolder: Guide = {
   builds: [
     'Builds vary by guide. Common cores in Wild Rift: Muramana, Trinity Force and Serylda’s Grudge, or Essence Reaver, Black Cleaver and Spear of Shojin.',
     'Add Infinity Edge for crit: Q damage scales with critical strike chance.',
-    'Defensive boots with Stasis Enchant against dive.',
+    'Defensive boots against dive: Plated Steelcaps into AD, Mercury’s Treads into AP or heavy CC.',
   ],
   remember: ['Never miss a Q last-hit.', 'Survive lane; 175 stacks wins the game.', 'Fly early, not after the stun.'],
   sources: [
