@@ -52,6 +52,12 @@ export interface Guide {
   tiers?: { stacks: number; name: string; text: string }[];
   stackRules?: string[];
   plans?: StackPlan[];
+  /** Heading for `plans`; defaults to "Stack plans". */
+  plansTitle?: string;
+  /** Heading for `lanes`; defaults to "Lane matchups" (e.g. "Jungle matchups"). */
+  lanesTitle?: string;
+  /** Labels for good / neutral / bad; default Easy lane / Even lane / Hard lane. */
+  ratingLabels?: Record<Rating, string>;
   /** Label for LaneMatchup.plan; defaults to "Stack plan". */
   planLabel?: string;
   /** Intro above the lane matchups. */
