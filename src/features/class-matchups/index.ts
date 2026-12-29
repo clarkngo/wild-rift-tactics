@@ -1,7 +1,7 @@
 import type { Section } from '../../sections';
 import type { Rating } from '../baron-matchups/types';
 import { hasMatchups, matchupUrl } from '../baron-matchups';
-import { esc, portrait } from '../../shared/dom';
+import { confTag, esc, portrait } from '../../shared/dom';
 import data from './classes.json';
 import lanesData from './lanes.json';
 
@@ -186,7 +186,7 @@ function renderLane(app: HTMLElement, id: string) {
         if (!list.length) return '';
         return `<h4>${RATING_META[r].label}</h4><ul class="lane-vs">${list
           .map(
-            (m) => `<li><strong>${esc(typeName(m.other))}</strong>${m.confidence === 'low' ? ' <span class="tag tag-low">low</span>' : ''}: ${esc(m.why)}${
+            (m) => `<li><strong>${esc(typeName(m.other))}</strong>${m.confidence === 'low' ? ` ${confTag('low')}` : ''}: ${esc(m.why)}${
               r !== 'good' ? `<span class="lane-tip">${esc(m.tip)}</span>` : ''
             }</li>`,
           )

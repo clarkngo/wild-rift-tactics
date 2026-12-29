@@ -16,11 +16,11 @@ export const drmundo: Guide = {
   summary:
     'A health-cost juggernaut whose damage and healing grow with bonus HP. Weak at levels 1–3, very hard to kill once he has two HP items and his level 5 ult. Itemizing well is most of the champion: build HP first, then pick armor, magic resist or anti-heal based on who is actually hitting you.',
   kit: [
-    { key: 'Passive', name: 'Goes Where He Pleases', text: 'Extra HP regen. Every so often he ignores the next immobilize; when that happens he pays a little current HP and drops a canister. Walk over it to heal and shorten the cooldown. Enemies can walk over it to destroy it.' },
-    { key: 'Q', name: 'Infected Bonesaw', text: 'Costs HP. Thrown cleaver that deals magic damage based on the target’s current HP and slows. Hitting refunds part of the cost, and all of it on a champion or monster.' },
-    { key: 'W', name: 'Heart Zapper', text: 'Costs current HP. Damages enemies around you over a few seconds and stores part of the damage you take as grey health. Recast to detonate; hitting a champion or large monster heals back much more of the grey health.' },
-    { key: 'E', name: 'Blunt Force Trauma', text: 'Passive bonus AD that rises as your HP drops. Active: your next attack resets the attack timer, deals bonus damage based on missing HP, and knocks back small units it kills into enemies behind them.' },
-    { key: 'R', name: 'Maximum Dosage', text: 'Unlocks at level 5. For 10 seconds: base HP based on missing HP, bonus AD from bonus HP, bonus move speed, and a large share of max HP regenerated over the duration.' },
+    { key: 'Passive', icon: 'passive/DrMundo_P.png', name: 'Goes Where He Pleases', text: 'Extra HP regen. Every so often he ignores the next immobilize; when that happens he pays a little current HP and drops a canister. Walk over it to heal and shorten the cooldown. Enemies can walk over it to destroy it.' },
+    { key: '1', icon: 'spell/DrMundoQ.png', name: 'Infected Bonesaw', text: 'Costs HP. Thrown cleaver that deals magic damage based on the target’s current HP and slows. Hitting refunds part of the cost, and all of it on a champion or monster.' },
+    { key: '2', icon: 'spell/DrMundoW.png', name: 'Heart Zapper', text: 'Costs current HP. Damages enemies around you over a few seconds and stores part of the damage you take as grey health. Recast to detonate; hitting a champion or large monster heals back much more of the grey health.' },
+    { key: '3', icon: 'spell/DrMundoE.png', name: 'Blunt Force Trauma', text: 'Passive bonus AD that rises as your HP drops. Active: your next attack resets the attack timer, deals bonus damage based on missing HP, and knocks back small units it kills into enemies behind them.' },
+    { key: 'Ult', icon: 'spell/DrMundoR.png', name: 'Maximum Dosage', text: 'Unlocks at level 5. For 10 seconds: base HP based on missing HP, bonus AD from bonus HP, bonus move speed, and a large share of max HP regenerated over the duration.' },
   ],
   items: [
     {

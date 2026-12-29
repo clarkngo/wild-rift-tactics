@@ -15,11 +15,11 @@ export const smolder: Guide = {
   summary:
     'A scaling marksman who gets permanently stronger every time his abilities hit a champion or his Q kills a unit. Weak in early all-ins, a team-fight monster once his Q burns and executes. Your whole game is: survive lane, never miss a Q stack, and reach 175.',
   kit: [
-    { key: 'Passive', name: 'Dragon Practice', text: 'A permanent stack each time an ability hits an enemy champion, or Q kills a minion or monster. Stacks add damage to Q, W and E.' },
-    { key: 'Q', name: 'Super Scorcher Breath', text: 'Targeted fireball with your attack range. Your main farming and stacking tool; it upgrades at 25, 100 and 175 stacks.' },
-    { key: 'W', name: 'Achooo!', text: 'Long-range sneeze that slows and explodes on champions. Only the first hit on each champion gives a stack.' },
-    { key: 'E', name: 'Flap, Flap, Flap', text: 'Fly for a short time with bonus move speed, over walls, firing bolts at the lowest-health enemy nearby. One stack per cast. Ends if you cast another ability or get immobilized.' },
-    { key: 'R', name: 'MMOOOMMMM!', text: 'His mother breathes a long wave of fire from behind him. Heals you, deals more damage and slows in the middle of the wave.' },
+    { key: 'Passive', icon: 'passive/Icons_Smolder_Passive.png', name: 'Dragon Practice', text: 'A permanent stack each time an ability hits an enemy champion, or Q kills a minion or monster. Stacks add damage to Q, W and E.' },
+    { key: '1', icon: 'spell/SmolderQ.png', name: 'Super Scorcher Breath', text: 'Targeted fireball with your attack range. Your main farming and stacking tool; it upgrades at 25, 100 and 175 stacks.' },
+    { key: '2', icon: 'spell/SmolderW.png', name: 'Achooo!', text: 'Long-range sneeze that slows and explodes on champions. Only the first hit on each champion gives a stack.' },
+    { key: '3', icon: 'spell/SmolderE.png', name: 'Flap, Flap, Flap', text: 'Fly for a short time with bonus move speed, over walls, firing bolts at the lowest-health enemy nearby. One stack per cast. Ends if you cast another ability or get immobilized.' },
+    { key: 'Ult', icon: 'spell/SmolderR.png', name: 'MMOOOMMMM!', text: 'His mother breathes a long wave of fire from behind him. Heals you, deals more damage and slows in the middle of the wave.' },
   ],
   tiers: [
     { stacks: 25, name: 'Splash', text: 'Q explodes on impact and hits enemies around the target. Your wave clear starts here.' },

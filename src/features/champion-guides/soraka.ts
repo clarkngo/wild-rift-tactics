@@ -16,11 +16,11 @@ export const soraka: Guide = {
   summary:
     'The strongest pure healer: she wins long lanes and long fights by healing more than the enemy can deal. Her heal gets shorter cooldowns every time her Q hits a champion, so landing Q is the skill. Very weak if caught: she has no dash and only one crowd control spell.',
   kit: [
-    { key: 'Passive', name: 'Salvation', text: 'Large bonus move speed while moving toward nearby allied champions who are low on HP.' },
-    { key: 'Q', name: 'Starcall', text: 'A star that lands after a delay, damages and slows. Hitting a champion lowers W’s cooldown and heals you over time. After three heals on damaged allies, the next Q is bigger and hits harder.' },
-    { key: 'W', name: 'Astral Infusion', text: 'Heals an ally; overhealing becomes a short shield. In Wild Rift it costs mana only (the old HP cost was removed), so you can heal freely as long as your mana lasts.' },
-    { key: 'E', name: 'Equinox', text: 'A zone that silences enemies inside it, then erupts to root anyone still there. Most cleanses don’t remove the silence, and spell shields don’t block it.' },
-    { key: 'R', name: 'Wish', text: 'Unlocks at level 5. Heals you and every allied champion on the map; low allies are healed more.' },
+    { key: 'Passive', icon: 'passive/Soraka_Passive.png', name: 'Salvation', text: 'Large bonus move speed while moving toward nearby allied champions who are low on HP.' },
+    { key: '1', icon: 'spell/SorakaQ.png', name: 'Starcall', text: 'A star that lands after a delay, damages and slows. Hitting a champion lowers W’s cooldown and heals you over time. After three heals on damaged allies, the next Q is bigger and hits harder.' },
+    { key: '2', icon: 'spell/SorakaW.png', name: 'Astral Infusion', text: 'Heals an ally; overhealing becomes a short shield. In Wild Rift it costs mana only (the old HP cost was removed), so you can heal freely as long as your mana lasts.' },
+    { key: '3', icon: 'spell/SorakaE.png', name: 'Equinox', text: 'A zone that silences enemies inside it, then erupts to root anyone still there. Most cleanses don’t remove the silence, and spell shields don’t block it.' },
+    { key: 'Ult', icon: 'spell/SorakaR.png', name: 'Wish', text: 'Unlocks at level 5. Heals you and every allied champion on the map; low allies are healed more.' },
   ],
   items: [
     { name: 'Relic Shield', slot: 'core', when: 'Starting item', why: 'Support starter with HP that gives gold through charges and upgrades through a quest. Leave minions to your marksman.', confidence: 'medium' },

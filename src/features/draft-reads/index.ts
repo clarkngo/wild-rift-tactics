@@ -1,5 +1,5 @@
 import type { Section } from '../../sections';
-import { esc, portrait } from '../../shared/dom';
+import { confLegend, confTag, esc, portrait } from '../../shared/dom';
 import type { Draft, DraftData, Edge, Pattern, Pick, Role } from './types';
 import data from './drafts.json';
 
@@ -14,7 +14,7 @@ const EDGE_LABEL: Record<Edge, string> = { us: 'Us', them: 'Them', even: 'Even' 
 
 const pic = (p: Pick, size: number) => portrait({ id: p.name.toLowerCase(), name: p.name, img: p.img }, size);
 const edge = (e: Edge) => `<span class="dr-edge dr-edge-${e}">${EDGE_LABEL[e]}</span>`;
-const conf = (c: string) => `<span class="tag tag-${c}" title="Confidence in this read">${c}</span>`;
+const conf = confTag;
 const list = (items: string[], tag: 'ul' | 'ol' = 'ul') => `<${tag}>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</${tag}>`;
 const draftsWith = (id: string) => DRAFTS.filter((d) => d.patterns.some((p) => p.id === id));
 const patternChip = (p: Pattern) =>
@@ -97,6 +97,7 @@ function renderDraft(app: HTMLElement, d: Draft) {
       ${teamRow('Enemy team', d.them)}
     </section>
 
+    ${confLegend()}
     <h2 class="section-title" id="reads">The five questions ${conf(d.confidence)}</h2>
     <dl class="dr-reads">${QUESTIONS.map(
       (q) => `<div><dt>${esc(q.name)} ${edge(d.reads[q.id].edge)}</dt><dd>${esc(d.reads[q.id].note)}</dd></div>`,
