@@ -4,9 +4,13 @@ import { esc, portrait } from '../../shared/dom';
 import type { Guide, ItemChoice } from './types';
 import { smolder } from './smolder';
 import { drmundo } from './drmundo';
+import { nami } from './nami';
+import { soraka } from './soraka';
+import { morgana } from './morgana';
+import { amumu } from './amumu';
 
 const ROUTE = 'guides';
-const GUIDES: Guide[] = [smolder, drmundo];
+const GUIDES: Guide[] = [smolder, drmundo, nami, soraka, morgana, amumu];
 
 /** Whether a champion has a guide; lets other sections link to it. */
 export const hasGuide = (id: string) => GUIDES.some((g) => g.id === id);
@@ -65,9 +69,9 @@ function tierLadder(tiers: NonNullable<Guide['tiers']>) {
 function renderGuide(app: HTMLElement, g: Guide) {
   const jumps = [
     g.tiers && ['stacks', 'Stacking'],
-    g.plans && ['plans', 'Stack plans'],
+    g.plans && ['plans', g.plansTitle ?? 'Stack plans'],
     g.items && ['items', 'Items'],
-    ['lanes', 'Lane matchups'],
+    ['lanes', g.lanesTitle ?? 'Lane matchups'],
     ['teams', 'Team matchups'],
     ['build', 'Build'],
   ].filter((j): j is string[] => !!j);
@@ -96,7 +100,7 @@ function renderGuide(app: HTMLElement, g: Guide) {
         : ''
     }
 
-    ${g.plans ? '<h2 class="section-title" id="plans">Stack plans</h2>' : ''}
+    ${g.plans ? `<h2 class="section-title" id="plans">${esc(g.plansTitle ?? 'Stack plans')}</h2>` : ''}
     ${(g.plans ?? [])
       .map(
         (p) => `
@@ -117,7 +121,7 @@ function renderGuide(app: HTMLElement, g: Guide) {
         : ''
     }
 
-    <h2 class="section-title" id="lanes">Lane matchups</h2>
+    <h2 class="section-title" id="lanes">${esc(g.lanesTitle ?? 'Lane matchups')}</h2>
     <p class="loop-note">${esc(g.lanesNote)}</p>
     ${g.lanes
       .map(
@@ -125,7 +129,7 @@ function renderGuide(app: HTMLElement, g: Guide) {
       <details class="matchup matchup-${l.rating}" id="lane-${l.id}">
         <summary>
           <span class="cg-lane"><span class="matchup-name">${esc(l.name)}</span><small>${esc(l.examples)}</small>
-            <span class="cg-meta"><span class="cg-rating">${RATING_LABEL[l.rating]}</span>${conf(l.confidence)}</span></span>
+            <span class="cg-meta"><span class="cg-rating">${esc((g.ratingLabels ?? RATING_LABEL)[l.rating])}</span>${conf(l.confidence)}</span></span>
         </summary>
         <div class="matchup-body">
           <p class="remember"><strong>${esc(g.planLabel ?? 'Stack plan')}:</strong> ${esc(l.plan)}</p>
@@ -163,7 +167,7 @@ export const championGuides: Section = {
   route: ROUTE,
   title: 'Champion Guides',
   navLabel: 'Guides',
-  description: 'Smolder and Dr. Mundo: how to stack or itemize, what to do in each lane matchup, and how to play into different team comps.',
+  description: 'Smolder, Dr. Mundo, Nami, Soraka, Morgana and a beginner Amumu jungle guide: what to build, how to play each matchup, and how to play into different team comps.',
   render(app, [id, part]) {
     const g = GUIDES.find((x) => x.id === id);
     if (!id) return renderIndex(app);
