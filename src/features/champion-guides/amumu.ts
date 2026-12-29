@@ -27,7 +27,7 @@ export const amumu: Guide = {
   ],
   route: {
     title: 'First clear route',
-    intro: 'A full clear of your own jungle, starting at blue because Amumu needs mana for Despair (2). Camp positions are traced from the in-game Rift Guide map.',
+    intro: 'A full clear of your own jungle, starting at blue because Amumu needs mana for Despair (2). Clear all six camps, then one Scuttle Crab: that puts you at level 5, when Curse of the Sad Mummy (Ult) unlocks. Camp positions are traced from the in-game Rift Guide map.',
     confidence: 'high',
     steps: [
       { camp: 'Blue Sentinel', x: 53, y: 83, note: 'Start here with your laners’ help. Turn Despair (2) on and Smite it.' },
@@ -36,9 +36,10 @@ export const amumu: Guide = {
       { camp: 'Raptors', x: 94, y: 120, note: 'Cross mid lane into your Dragon-side jungle.' },
       { camp: 'Red Brambleback', x: 103, y: 139, note: 'Smite it. Red buff slows with your attacks, which helps your first gank.' },
       { camp: 'Krugs', x: 130, y: 149, note: 'Last camp of the clear.' },
+      { camp: 'Scuttle Crab', x: 150, y: 143, note: 'Take the Dragon-side Scuttle, since you finish next to it. It wanders along the river, so look up and down for it. This kill gets you to level 5.' },
     ],
-    after: 'Look at Dragon lane and mid: gank whichever enemy is pushed up with no escape ready. If nobody is, back to buy and start the second clear.',
-    alt: 'Red start runs the same route backwards: Red Brambleback, Krugs, Raptors, Wolves, Blue Sentinel, Gromp, then look at Baron lane and mid.',
+    after: 'You’re level 5 with your ult. Look at Dragon lane and mid: gank whichever enemy is pushed up with no escape ready. If nobody is, back to buy and start the second clear.',
+    alt: 'Red start runs the same route backwards: Red Brambleback, Krugs, Raptors, Wolves, Blue Sentinel, Gromp, then the Baron-side Scuttle Crab for level 5, then look at Baron lane and mid.',
   },
   items: [
     { name: 'Plated Steelcaps', slot: 'boots', when: 'Default, and into physical damage', why: 'HP, armor and less damage from basic attacks. Stacks with Tantrum (3)’s physical damage reduction.', confidence: 'high' },
@@ -59,12 +60,13 @@ export const amumu: Guide = {
     {
       id: 'clear',
       name: '1. Your first clear',
-      when: 'The jungle is your lane. Full clears give you gold and levels; you hit level 4 before ganking.',
+      when: 'The jungle is your lane. Full clears give you gold and levels: all six camps plus one Scuttle Crab gets you to level 5, so your first gank has Curse of the Sad Mummy (Ult).',
       steps: [
         'Start at your blue buff (Blue Sentinel): it gives haste and mana, and Amumu uses mana for Despair (2). Your laners help you hit it, then go to lane.',
         'At each camp: turn Despair (2) on, auto, and use Tantrum (3) often. Every attack a monster lands on you lowers Tantrum (3)’s cooldown.',
         'Turn Despair (2) off when you walk between camps. It drains mana every second it’s on.',
         'Use Smite on the buff camps. It heals you, and after a few uses it upgrades to Chilling Smite, which you can also use on champions.',
+        'Finish with a Scuttle Crab. There’s one in the Baron river and one in the Dragon river, and they wander, so take the one on the side where your clear ends.',
         'Don’t take lane minions early. Jungle Smite reduces your gold and XP from them for the first few minutes.',
       ],
       confidence: 'medium',
@@ -182,6 +184,7 @@ export const amumu: Guide = {
     'Older guides list Aftershock (not in Wild Rift), Stoneplate Enchant (removed 7.2) and Protector’s Vow (removed 7.1).',
   ],
   remember: [
+    'Six camps plus one Scuttle Crab = level 5.',
     'Turn Despair (2) off between camps.',
     'Two Bandage Toss (1) charges: if one misses, walk closer before the second.',
     'Gank pushed lanes with crowd control to follow up.',

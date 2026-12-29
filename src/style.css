@@ -455,6 +455,8 @@ a.filter { text-decoration: none; }
 .cg-route figcaption { font-size: 13px; color: var(--muted); text-align: center; margin-top: 6px; }
 .rt-ground { fill: color-mix(in srgb, var(--good) 14%, var(--surface)); stroke: var(--border); }
 .rt-river { fill: none; stroke: color-mix(in srgb, #2f6bff 45%, transparent); stroke-width: 16; }
+.rt-scuttle ellipse { fill: none; stroke: color-mix(in srgb, var(--text) 45%, transparent); stroke-width: 1; stroke-dasharray: 2 2; }
+.rt-scuttle circle { fill: #3fb8a8; stroke: var(--bg); stroke-width: 1; }
 .rt-pit { fill: color-mix(in srgb, #8a4dff 45%, var(--surface)); stroke: var(--border); }
 .rt-lane { fill: none; stroke: color-mix(in srgb, var(--text) 18%, transparent); stroke-width: 9; stroke-linejoin: round; }
 .rt-base { fill: color-mix(in srgb, #2f6bff 70%, var(--surface)); }
