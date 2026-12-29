@@ -38,6 +38,25 @@ export interface ItemChoice {
   confidence: Confidence;
 }
 
+/** One camp on a jungle route, drawn on a 200×200 schematic map (your base bottom-left). */
+export interface RouteStep {
+  camp: string;
+  x: number;
+  y: number;
+  note: string;
+}
+
+export interface JungleRoute {
+  title: string;
+  intro: string;
+  confidence: Confidence;
+  steps: RouteStep[];
+  /** What to do after the last camp. */
+  after: string;
+  /** The mirrored route, in words. */
+  alt: string;
+}
+
 export interface Guide {
   id: string;
   name: string;
@@ -47,7 +66,8 @@ export interface Guide {
   patch: string;
   reviewed: boolean;
   summary: string;
-  kit: { key: string; name: string; text: string }[];
+  /** key: Passive, 1, 2, 3 or Ult (Wild Rift has no Q/W/E/R). icon: Data Dragon path, e.g. spell/AmumuQ.png. */
+  kit: { key: string; icon?: string; name: string; text: string }[];
   /** Stacking champions only (e.g. Smolder). */
   tiers?: { stacks: number; name: string; text: string }[];
   stackRules?: string[];
@@ -62,6 +82,8 @@ export interface Guide {
   planLabel?: string;
   /** Intro above the lane matchups. */
   lanesNote: string;
+  /** Jungle clear route with a schematic map (junglers only). */
+  route?: JungleRoute;
   /** Itemization table: core, boots and situational items. */
   items?: ItemChoice[];
   lanes: LaneMatchup[];

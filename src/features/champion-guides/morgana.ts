@@ -17,11 +17,11 @@ export const morgana: Guide = {
   summary:
     'A pick support with one of the longest roots in the game and a shield that blocks crowd control. Q wins fights on its own when it lands; E denies the enemy’s engage or hook. She doesn’t heal allies, so she wins lane by catching people, not by sustaining.',
   kit: [
-    { key: 'Passive', name: 'Soul Siphon', text: 'Heals you for part of the damage your abilities deal to champions, large minions and bigger monsters.' },
-    { key: 'Q', name: 'Dark Binding', text: 'Long-range bolt that damages and roots the first enemy hit for about 2–2.75 seconds. Your main tool: a landed Q is usually a kill.' },
-    { key: 'W', name: 'Tormented Shadow', text: 'A pool that damages enemies standing in it for a few seconds, more the lower their HP. Healing from your passive lowers its cooldown.' },
-    { key: 'E', name: 'Black Shield', text: 'Shields you or an ally against magic damage and blocks crowd control while it holds. Use it on the ally the enemy is about to hook, stun or knock up.' },
-    { key: 'R', name: 'Soul Shackles', text: 'Unlocks at level 5. Tethers nearby enemy champions, damages and slows them, and gives you move speed. If they stay in range until the end, they are stunned.' },
+    { key: 'Passive', icon: 'passive/FallenAngel_Empathize.png', name: 'Soul Siphon', text: 'Heals you for part of the damage your abilities deal to champions, large minions and bigger monsters.' },
+    { key: '1', icon: 'spell/MorganaQ.png', name: 'Dark Binding', text: 'Long-range bolt that damages and roots the first enemy hit for about 2–2.75 seconds. Your main tool: a landed Q is usually a kill.' },
+    { key: '2', icon: 'spell/MorganaW.png', name: 'Tormented Shadow', text: 'A pool that damages enemies standing in it for a few seconds, more the lower their HP. Healing from your passive lowers its cooldown.' },
+    { key: '3', icon: 'spell/MorganaE.png', name: 'Black Shield', text: 'Shields you or an ally against magic damage and blocks crowd control while it holds. Use it on the ally the enemy is about to hook, stun or knock up.' },
+    { key: 'Ult', icon: 'spell/MorganaR.png', name: 'Soul Shackles', text: 'Unlocks at level 5. Tethers nearby enemy champions, damages and slows them, and gives you move speed. If they stay in range until the end, they are stunned.' },
   ],
   items: [
     { name: 'Spectral Sickle', slot: 'core', when: 'Starting item', why: 'Support starter with AP or AD that gives gold through charges and upgrades through a quest. Fits Morgana’s trading. Leave minions to your marksman.', confidence: 'medium' },

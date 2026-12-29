@@ -16,11 +16,11 @@ export const nami: Guide = {
   summary:
     'An enchanter who wins lane by making her marksman’s trades stronger, not by healing after losing them. E on your marksman before they trade, W bounces for heal and damage, and Q and R are the crowd control that starts fights. Weak if the enemy reaches her first.',
   kit: [
-    { key: 'Passive', name: 'Surging Tides', text: 'Allies hit by your abilities gain a short burst of move speed, bigger from R.' },
-    { key: 'Q', name: 'Aqua Prison', text: 'A bubble that lands after a short delay, deals magic damage and suspends enemies (a short airborne stun). Aim where they will be, not where they are.' },
-    { key: 'W', name: 'Ebb and Flow', text: 'A stream that bounces up to twice between champions: heals allies, damages enemies. Each bounce is weaker. Cast it on your marksman next to an enemy, or on an enemy next to your marksman, to get both.' },
-    { key: 'E', name: 'Tidecaller’s Blessing', text: 'Empowers your or an ally’s next 3 basic attacks for a few seconds: bonus magic damage and a slow on each hit. This is your main lane trading tool.' },
-    { key: 'R', name: 'Tidal Wave', text: 'Unlocks at level 5. A slow, very long-range wave that damages, briefly knocks up and slows every enemy it passes. The slow is longer the further it has traveled.' },
+    { key: 'Passive', icon: 'passive/NamiPassive.png', name: 'Surging Tides', text: 'Allies hit by your abilities gain a short burst of move speed, bigger from R.' },
+    { key: '1', icon: 'spell/NamiQ.png', name: 'Aqua Prison', text: 'A bubble that lands after a short delay, deals magic damage and suspends enemies (a short airborne stun). Aim where they will be, not where they are.' },
+    { key: '2', icon: 'spell/NamiW.png', name: 'Ebb and Flow', text: 'A stream that bounces up to twice between champions: heals allies, damages enemies. Each bounce is weaker. Cast it on your marksman next to an enemy, or on an enemy next to your marksman, to get both.' },
+    { key: '3', icon: 'spell/NamiE.png', name: 'Tidecaller’s Blessing', text: 'Empowers your or an ally’s next 3 basic attacks for a few seconds: bonus magic damage and a slow on each hit. This is your main lane trading tool.' },
+    { key: 'Ult', icon: 'spell/NamiR.png', name: 'Tidal Wave', text: 'Unlocks at level 5. A slow, very long-range wave that damages, briefly knocks up and slows every enemy it passes. The slow is longer the further it has traveled.' },
   ],
   items: [
     { name: 'Relic Shield or Spectral Sickle', slot: 'core', when: 'Starting item', why: 'Wild Rift’s support starters: they give gold through charges instead of last hits, and a quest upgrades them. Leave minions to your marksman, since the item cuts your gold from them. Relic Shield for HP; Spectral Sickle for AP and more trade damage.', confidence: 'medium' },

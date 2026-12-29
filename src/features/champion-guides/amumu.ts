@@ -19,12 +19,27 @@ export const amumu: Guide = {
   summary:
     'The easiest jungler to learn: a tank with a healthy clear, two chances per gank to land a stun, and one of the best team fight ultimates in the game. This guide covers the jungle basics through his kit: how to clear, when to gank, how to take objectives, and what to do in fights.',
   kit: [
-    { key: 'Passive', name: 'Cursed Touch', text: 'Your basic attacks and R curse enemies for a few seconds. Cursed enemies take bonus true damage from all magic damage, so your team’s mages hit harder.' },
-    { key: 'Q', name: 'Bandage Toss', text: 'Throw a bandage: the first enemy hit is damaged, stunned for 1 second, and you pull yourself to them. Holds 2 charges, so a miss isn’t the end of the gank. You can turn on W during the dash.' },
-    { key: 'W', name: 'Despair', text: 'Toggle. Damages nearby enemies every half second, including a slice of their max HP. Drains mana every second while on, so turn it off between camps.' },
-    { key: 'E', name: 'Tantrum', text: 'Passive: you take less damage from every physical hit. Active: damages and briefly slows enemies around you. Each basic attack that hits you lowers its cooldown, so it comes back fast while you tank.' },
-    { key: 'R', name: 'Curse of the Sad Mummy', text: 'Unlocks at level 5. Damages and stuns every enemy around you for 1.5 seconds. Your team fight win condition.' },
+    { key: 'Passive', icon: 'passive/Amumu_Passive.png', name: 'Cursed Touch', text: 'Your basic attacks and R curse enemies for a few seconds. Cursed enemies take bonus true damage from all magic damage, so your team’s mages hit harder.' },
+    { key: '1', icon: 'spell/BandageToss.png', name: 'Bandage Toss', text: 'Throw a bandage: the first enemy hit is damaged, stunned for 1 second, and you pull yourself to them. Holds 2 charges, so a miss isn’t the end of the gank. You can turn on W during the dash.' },
+    { key: '2', icon: 'spell/AuraofDespair.png', name: 'Despair', text: 'Toggle. Damages nearby enemies every half second, including a slice of their max HP. Drains mana every second while on, so turn it off between camps.' },
+    { key: '3', icon: 'spell/Tantrum.png', name: 'Tantrum', text: 'Passive: you take less damage from every physical hit. Active: damages and briefly slows enemies around you. Each basic attack that hits you lowers its cooldown, so it comes back fast while you tank.' },
+    { key: 'Ult', icon: 'spell/CurseoftheSadMummy.png', name: 'Curse of the Sad Mummy', text: 'Unlocks at level 5. Damages and stuns every enemy around you for 1.5 seconds. Your team fight win condition.' },
   ],
+  route: {
+    title: 'First clear route',
+    intro: 'A full clear of your own jungle, starting at blue because Amumu needs mana for Despair (2). Wild Rift’s wiki only documents the buff camps, so check the small-camp layout in game.',
+    confidence: 'low',
+    steps: [
+      { camp: 'Blue Sentinel', x: 52, y: 112, note: 'Start here with your laners’ help. Turn Despair (2) on and Smite it.' },
+      { camp: 'Gromp', x: 40, y: 88, note: 'Despair on, and use Tantrum (3) every time it’s back.' },
+      { camp: 'Wolves', x: 62, y: 130, note: 'Turn Despair off for the walk over to save mana.' },
+      { camp: 'Raptors', x: 96, y: 124, note: 'Cross mid lane into your Dragon-side jungle.' },
+      { camp: 'Red Brambleback', x: 122, y: 150, note: 'Smite it. Red buff slows with your attacks, which helps your first gank.' },
+      { camp: 'Krugs', x: 138, y: 162, note: 'Last camp of the clear.' },
+    ],
+    after: 'Look at Dragon lane and mid: gank whichever enemy is pushed up with no escape ready. If nobody is, back to buy and start the second clear.',
+    alt: 'Red start runs the same route backwards: Red Brambleback, Krugs, Raptors, Wolves, Blue Sentinel, Gromp, then look at Baron lane and mid.',
+  },
   items: [
     { name: 'Plated Steelcaps', slot: 'boots', when: 'Default, and into physical damage', why: 'HP, armor and less damage from basic attacks. Stacks with E’s physical damage reduction.', confidence: 'high' },
     { name: 'Mercury’s Treads', slot: 'boots', when: 'Into mages or lots of crowd control', why: 'Magic resist, HP and tenacity.', confidence: 'high' },

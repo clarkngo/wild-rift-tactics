@@ -45,5 +45,7 @@ export const BARON_CHAMPIONS: Champion[] = [
 export const championById = new Map(BARON_CHAMPIONS.map((c) => [c.id, c]));
 
 const DDRAGON_VERSION = '14.20.1';
+/** Ability or passive icon from Data Dragon (PC art; Wild Rift icons are close but not identical). */
+export const abilityIconUrl = (path: string) => `https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VERSION}/img/${path}`;
 export const portraitUrl = (c: Champion) =>
   `https://ddragon.leagueoflegends.com/cdn/${DDRAGON_VERSION}/img/champion/${c.img}.png`;

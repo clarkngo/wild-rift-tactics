@@ -1,7 +1,7 @@
 import type { Section } from '../../sections';
 import type { EnemyMatchups, Matchup, Rating } from './types';
 import { BARON_CHAMPIONS, championById } from '../../shared/champions';
-import { esc, portrait } from '../../shared/dom';
+import { confLegend, confTag, esc, portrait } from '../../shared/dom';
 import { guideUrl, hasGuide } from '../champion-guides';
 
 const ROUTE = 'baron-matchups';
@@ -62,7 +62,7 @@ function renderMatchup(m: Matchup) {
       <summary>
         ${c ? portrait(c, 44) : ''}
         <span class="matchup-name">${esc(name)}</span>
-        <span class="tag tag-${m.confidence}" title="Confidence in this advice">${m.confidence}</span>
+        ${confTag(m.confidence)}
       </summary>
       <div class="matchup-body">
         <p class="why">${esc(m.why)}</p>
@@ -115,6 +115,7 @@ function renderEnemy(app: HTMLElement, id: string) {
       <h2>What ${esc(enemy.name)} wants to do</h2>
       <ul>${data.threats.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
     </section>
+    ${confLegend()}
     ${groups}`;
 }
 
