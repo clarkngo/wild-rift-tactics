@@ -87,6 +87,10 @@ function routeMap(r: JungleRoute) {
         <text x="146" y="9" class="rt-label">ENEMY</text>
         <circle cx="66" cy="47" r="9" class="rt-pit" /><text x="66" y="34" class="rt-label" text-anchor="middle">BARON</text>
         <circle cx="130" cy="123" r="9" class="rt-pit" /><text x="146" y="118" class="rt-label">DRAGON</text>
+        <g class="rt-scuttle"><ellipse cx="88" cy="70" rx="14" ry="5" transform="rotate(48 88 70)" /><circle cx="88" cy="70" r="3.5" /></g>
+        <g class="rt-scuttle"><ellipse cx="150" cy="143" rx="14" ry="5" transform="rotate(46 150 143)" /><circle cx="150" cy="143" r="3.5" /></g>
+        <text x="96" y="64" class="rt-label">SCUTTLE</text>
+        <text x="160" y="164" class="rt-label">SCUTTLE</text>
         <path d="${path}" class="rt-path" marker-end="url(#rt-arrow)" />
         <defs><marker id="rt-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="rt-arrowhead" /></marker></defs>
         ${pts
