@@ -75,7 +75,7 @@ function routeMap(r: JungleRoute) {
     <figure class="cg-route">
       <svg viewBox="0 0 200 200" role="img" aria-label="Map of the route: ${esc(pts.map((p) => p.camp).join(', then '))}">
         <rect x="1" y="1" width="198" height="198" rx="10" class="rt-ground" />
-        <path d="M0 0 L200 200" class="rt-river" />
+        <path d="M0 4 C30 26 50 38 66 47 C92 70 110 104 130 123 C150 142 175 170 200 196" class="rt-river" />
         <path d="M22 178 L22 22 L178 22" class="rt-lane" />
         <path d="M22 178 L178 178 L178 22" class="rt-lane" />
         <path d="M22 178 L178 22" class="rt-lane" />
@@ -85,6 +85,8 @@ function routeMap(r: JungleRoute) {
         <text x="100" y="196" class="rt-label" text-anchor="middle">DRAGON LANE</text>
         <text x="30" y="196" class="rt-label">YOU</text>
         <text x="146" y="9" class="rt-label">ENEMY</text>
+        <circle cx="66" cy="47" r="9" class="rt-pit" /><text x="66" y="34" class="rt-label" text-anchor="middle">BARON</text>
+        <circle cx="130" cy="123" r="9" class="rt-pit" /><text x="146" y="118" class="rt-label">DRAGON</text>
         <path d="${path}" class="rt-path" marker-end="url(#rt-arrow)" />
         <defs><marker id="rt-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="rt-arrowhead" /></marker></defs>
         ${pts
@@ -93,7 +95,7 @@ function routeMap(r: JungleRoute) {
           )
           .join('')}
       </svg>
-      <figcaption>Schematic, not to scale. Wild Rift always shows your base at the bottom-left, so this works on both teams.</figcaption>
+      <figcaption>Camp positions traced from the in-game Rift Guide map. Wild Rift always shows your base at the bottom-left, so this works on both teams.</figcaption>
     </figure>`;
 }
 
