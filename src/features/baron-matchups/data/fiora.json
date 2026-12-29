@@ -2,29 +2,29 @@
   "enemy": "fiora",
   "patch": "draft",
   "reviewed": false,
-  "summary": "Duelist who wins through vitals (true %HP damage) and Riposte (W), which parries your key crowd control. Strong 1v1 at every stage; beat her by baiting W and punishing its cooldown.",
+  "summary": "Duelist who wins through vitals (true %HP damage) and Riposte (2), which parries your key crowd control. Strong 1v1 at every stage; beat her by baiting Riposte (2) and punishing its cooldown.",
   "threats": [
     "Vitals (Duelist's Dance): she repositions to strike the marked side for true damage and move speed.",
-    "Riposte (W) blocks damage and debuffs, and stuns you if it parried your CC.",
-    "Q (Lunge) cooldown is refunded when she hits a vital, so short trades favor her.",
-    "R (Grand Challenge) at level 5 marks four vitals; hitting all of them creates a healing zone."
+    "Riposte (2) blocks damage and debuffs, and stuns you if it parried your CC.",
+    "Lunge (1) cooldown is refunded when she hits a vital, so short trades favor her.",
+    "Grand Challenge (Ult) at level 5 marks four vitals; hitting all of them creates a healing zone."
   ],
   "matchups": [
     {
       "champion": "pantheon",
       "rating": "good",
       "confidence": "medium",
-      "why": "Pantheon's level 1–5 damage is among the highest in Baron lane, and Comet Spear poke keeps her low before she can trade. Aegis Assault (E) blocks her damage from the front.",
+      "why": "Pantheon's level 1–5 damage is among the highest in Baron lane, and Comet Spear poke keeps her low before she can trade. Aegis Assault (3) blocks her damage from the front.",
       "trading": [
-        "Throw empowered Q (at 5 Mortal Will stacks) when she walks up to last-hit.",
-        "Only use W (Shield Vault) stun after she has used Riposte.",
-        "When she Lunges in, E to block her trade, then counter-trade.",
+        "Throw empowered Comet Spear (1) (at 5 Mortal Will stacks) when she walks up to last-hit.",
+        "Only use Shield Vault (2) stun after she has used Riposte.",
+        "When she Lunges in, Aegis Assault (3) to block her trade, then counter-trade.",
         "Keep facing her so she can't easily hit the vital behind you."
       ],
       "early": "Win the lane early. Pantheon falls off, so push for a kill or plates before 10 minutes.",
-      "spike": "At 5, R gives map pressure. If she's farming safely, use it to swing mid or Dragon lane.",
+      "spike": "At 5, Grand Starfall (Ult) gives map pressure. If she's farming safely, use it to swing mid or Dragon lane.",
       "wave": "Push and take plates while she can't contest your poke.",
-      "jungle": "W stun sets up a kill for your jungler; call the gank once her W is down.",
+      "jungle": "Shield Vault (2) stun sets up a kill for your jungler; call the gank once her Riposte (2) is down.",
       "build": "Conqueror or Electrocute. Lethality items.",
       "remember": "Bait Riposte first, then stun."
     },
@@ -34,16 +34,16 @@
       "confidence": "medium",
       "why": "Kennen is ranged and fast; Fiora must Lunge onto him to trade, and he can walk away with Lightning Rush. Riposte can only parry one ability, not the whole poke pattern.",
       "trading": [
-        "Auto + Q (Thundering Shuriken) poke at range; she must use Q to answer.",
-        "After she Lunges in, E (Lightning Rush) away and resume poking.",
-        "Don't apply your third stun mark while her W is up; she'll parry and stun you back."
+        "Auto + Thundering Shuriken (1) poke at range; she must use Lunge (1) to answer.",
+        "After she Lunges in, Lightning Rush (3) away and resume poking.",
+        "Don't apply your third stun mark while her Riposte (2) is up; she'll parry and stun you back."
       ],
       "early": "Your early poke grounds her. Harass her off every last-hit and keep the wave near your side.",
-      "spike": "At 5, R plus ignite makes her all-in very risky; if she dives you, stand in your R and stun her.",
+      "spike": "At 5, Slicing Maelstrom (Ult) plus ignite makes her all-in very risky; if she dives you, stand in your Slicing Maelstrom (Ult) and stun her.",
       "wave": "Hold the wave on your side; she can't reach you without walking through poke.",
-      "jungle": "Once you land the stun, call your jungler. Avoid playing for it while her W is ready.",
+      "jungle": "Once you land the stun, call your jungler. Avoid playing for it while her Riposte (2) is ready.",
       "build": "Electrocute. AP damage items; early boots for spacing.",
-      "remember": "Respect W. You win by poke, not by stun."
+      "remember": "Respect Electrical Surge (2). You win by poke, not by stun."
     },
     {
       "champion": "jax",
@@ -51,14 +51,14 @@
       "confidence": "medium",
       "why": "Both are cooldown duelists: Jax's Counter Strike dodges her autos, but her Riposte can parry his stun. Whoever wastes their parry first usually loses the trade.",
       "trading": [
-        "Hold E (Counter Strike) until she commits to an auto or Lunge.",
-        "If she parries your E stun, back off; she has the next trade.",
-        "Leap Strike (Q) onto her only after her W is down for an extended fight."
+        "Hold Counter Strike (3) until she commits to an auto or Lunge.",
+        "If she parries your Counter Strike (3) stun, back off; she has the next trade.",
+        "Leap Strike (1) onto her only after her Riposte (2) is down for an extended fight."
       ],
-      "early": "Even. Track her W and your E cooldowns and only fight when yours is up and hers isn't.",
-      "spike": "R gives you armor and MR plus extra on-hit; both of you scale well into side-lane 1v1s.",
+      "early": "Even. Track her Riposte (2) and your Counter Strike (3) cooldowns and only fight when yours is up and hers isn't.",
+      "spike": "Grandmaster's Might (Ult) gives you armor and MR plus extra on-hit; both of you scale well into side-lane 1v1s.",
       "wave": "Slow-push and fight on cooldown windows; don't fight in a big enemy wave.",
-      "jungle": "Ganks work best after she's used W on a creep wave or your E.",
+      "jungle": "Ganks work best after she's used Riposte (2) on a creep wave or your Counter Strike (3).",
       "build": "Conqueror. Trinity Force-style bruiser items; armor boots.",
       "remember": "Whoever burns their parry first loses."
     },
@@ -66,86 +66,86 @@
       "champion": "garen",
       "rating": "bad",
       "confidence": "high",
-      "why": "Fiora parries Garen's Q silence with Riposte and stuns him, then shreds his HP with vitals. Garen has no way to stick to her when she dashes out.",
+      "why": "Fiora parries Garen's Decisive Strike (1) silence with Riposte and stuns him, then shreds his HP with vitals. Garen has no way to stick to her when she dashes out.",
       "trading": [
-        "Never Q into her while W is up. It gets parried and you get stunned.",
-        "W (Courage) tenacity cuts her stun duration; activate it when she commits.",
-        "Short trades only after she has used W."
+        "Never Decisive Strike (1) into her while Riposte (2) is up. It gets parried and you get stunned.",
+        "Courage (2) tenacity cuts her stun duration; activate it when she commits.",
+        "Short trades only after she has used Riposte (2)."
       ],
-      "early": "Play safe and farm with E. Don't contest her for creeps when Q is up.",
-      "spike": "Your R can execute her, but Riposte can block it, so use R after her W is down.",
+      "early": "Play safe and farm with Judgment (3). Don't contest her for creeps when Lunge (1) is up.",
+      "spike": "Your Demacian Justice (Ult) can execute her, but Riposte can block it, so use Demacian Justice (Ult) after her Riposte (2) is down.",
       "wave": "Let her push into you and farm under tower.",
-      "jungle": "Ask for a gank early. She's weak to CC chains once W is used.",
+      "jungle": "Ask for a gank early. She's weak to CC chains once Riposte (2) is used.",
       "build": "Phase Rush to kite away. Armor boots.",
-      "remember": "Make her use W before you commit."
+      "remember": "Make her use Riposte (2) before you commit."
     },
     {
       "champion": "sion",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Fiora's vitals deal true %max HP damage, so your HP stacking feeds her. Riposte parries your charged Q and stuns you back, which takes away your main engage. If you're locked in, poke with E, scale, and win as a team-fight tank.",
+      "why": "Fiora's vitals deal true %max HP damage, so your HP stacking feeds her. Riposte parries your charged Decimating Smash (1) and stuns you back, which takes away your main engage. If you're locked in, poke with Roar of the Slayer (3), scale, and win as a team-fight tank.",
       "trading": [
-        "Throw E (Roar of the Slayer) when she walks up; it's spell damage she has to Riposte or eat.",
-        "Charge Q only after she has used Riposte; otherwise she parries it and stuns you.",
-        "Shield with W when she Lunges onto a vital, then recast it as she backs off.",
+        "Throw Roar of the Slayer (3) when she walks up; it's spell damage she has to Riposte or eat.",
+        "Charge Decimating Smash (1) only after she has used Riposte; otherwise she parries it and stuns you.",
+        "Shield with Soul Furnace (2) when she Lunges onto a vital, then recast it as she backs off.",
         "Turn so her vitals aren't facing her approach; don't let her chain vitals for free."
       ],
-      "early": "Farm safely and poke with E. Don't take short trades into her Q-into-vital pattern.",
-      "spike": "At 5 her R wins duels; don't fight it. Use your R to roam or join fights while she's in a side lane.",
+      "early": "Farm safely and poke with Roar of the Slayer (3). Don't take short trades into her Lunge (1)-into-vital pattern.",
+      "spike": "At 5 her Grand Challenge (Ult) wins duels; don't fight it. Use your Unstoppable Onslaught (Ult) to roam or join fights while she's in a side lane.",
       "wave": "Let her push and farm under tower; ping her when she shoves so your jungler can collapse.",
       "jungle": "She escapes with Lunge. Gank once Lunge or Riposte is on cooldown.",
       "build": "Grasp of the Undying. Armor boots; avoid relying on HP stacking alone.",
-      "remember": "Bait the parry, then Q."
+      "remember": "Bait the parry, then Decimating Smash (1)."
     },
     {
       "champion": "mordekaiser",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Riposte parries Mordekaiser's E pull and stuns him back, and vitals' true damage ignores his shield. Fiora wins inside his R because it makes the fight a pure 1v1. If you're locked in, poke with Q and hold your R for team fights.",
+      "why": "Riposte parries Mordekaiser's Death's Grasp (3) pull and stuns him back, and vitals' true damage ignores his shield. Fiora wins inside his Realm of Death (Ult) because it makes the fight a pure 1v1. If you're locked in, poke with Obliterate (1) and hold your Realm of Death (Ult) for team fights.",
       "trading": [
-        "Q (Obliterate) her when she walks up to farm; it's your safest damage and she has to Riposte or eat it.",
-        "Only cast E (Death's Grasp) after she has used Riposte; otherwise she parries it and stuns you.",
-        "Shield with W (Indestructible) when she Lunges onto a vital, then recast to heal.",
+        "Obliterate (1) her when she walks up to farm; it's your safest damage and she has to Riposte or eat it.",
+        "Only cast Death's Grasp (3) after she has used Riposte; otherwise she parries it and stuns you.",
+        "Shield with Indestructible (2) when she Lunges onto a vital, then recast to heal.",
         "Don't take long trades; her vitals heal her and refund Lunge every time she hits one."
       ],
-      "early": "Farm safely and Q poke. Back off when she has Riposte up and you're in Lunge range.",
-      "spike": "At 5 don't R her in lane; she wins the 1v1. Save it for a carry in team fights.",
+      "early": "Farm safely and Obliterate (1) poke. Back off when she has Riposte up and you're in Lunge range.",
+      "spike": "At 5 don't Realm of Death (Ult) her in lane; she wins the 1v1. Save it for a carry in team fights.",
       "wave": "Let her push and farm under tower; ping your jungler when she shoves.",
       "jungle": "She escapes with Lunge. Gank once Lunge or Riposte is on cooldown and pull her into your jungler.",
-      "build": "Conqueror. Armor boots; Zhonya's Hourglass to survive her R.",
-      "remember": "Bait Riposte, then E."
+      "build": "Conqueror. Armor boots; Zhonya's Hourglass to survive her Grand Challenge (Ult).",
+      "remember": "Bait Riposte, then Death's Grasp (3)."
     },
     {
       "champion": "poppy",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Fiora's vitals deal true %max HP damage that ignores your tankiness, and Riposte parries your E stun and stuns you back. If you're locked in, bait Riposte first and use W to stop her Lunge.",
+      "why": "Fiora's vitals deal true %max HP damage that ignores your tankiness, and Riposte parries your Heroic Charge (3) stun and stuns you back. If you're locked in, bait Riposte first and use Steadfast Presence (2) to stop her Lunge.",
       "trading": [
-        "Cast W (Steadfast Presence) when she Lunges toward a vital; it stops the dash.",
-        "Only E her after she has used Riposte; otherwise she parries it and stuns you.",
+        "Cast Steadfast Presence (2) when she Lunges toward a vital; it stops the dash.",
+        "Only Heroic Charge (3) her after she has used Riposte; otherwise she parries it and stuns you.",
         "Turn so her vitals aren't facing her approach; don't let her chain vitals for free.",
-        "Q (Hammer Shock) and walk away rather than standing in long trades."
+        "Hammer Shock (1) and walk away rather than standing in long trades."
       ],
-      "early": "Farm safely and trade only when Riposte is down. Her Q-into-vital trades out-damage yours.",
-      "spike": "At 5 your R can knock her away from her heal zone. Save it for her R.",
-      "wave": "Let her push and farm under tower; your E near the tower walls punishes dives.",
-      "jungle": "She escapes with Lunge. Gank with W ready to stop it.",
+      "early": "Farm safely and trade only when Riposte is down. Her Lunge (1)-into-vital trades out-damage yours.",
+      "spike": "At 5 your Keeper's Verdict (Ult) can knock her away from her heal zone. Save it for her Grand Challenge (Ult).",
+      "wave": "Let her push and farm under tower; your Heroic Charge (3) near the tower walls punishes dives.",
+      "jungle": "She escapes with Lunge. Gank with Steadfast Presence (2) ready to stop it.",
       "build": "Grasp of the Undying. Armor boots; avoid relying on HP alone.",
-      "remember": "Bait Riposte, then E."
+      "remember": "Bait Riposte, then Heroic Charge (3)."
     },
     {
       "champion": "chogath",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Fiora's vitals deal true %max HP damage, so every Feast stack makes her stronger against you. Riposte parries your Q or W and stuns you back. If you're locked in, bait out Riposte before you commit.",
+      "why": "Fiora's vitals deal true %max HP damage, so every Feast stack makes her stronger against you. Riposte parries your Rupture (1) or Feral Scream (2) and stuns you back. If you're locked in, bait out Riposte before you commit.",
       "trading": [
-        "Bait Riposte with E (Vorpal Spikes) autos first, then cast Q once it's used.",
-        "Never use Q and W together into a ready Riposte; she parries the first one.",
-        "Q the spot she Lunges to, not where she's standing.",
+        "Bait Riposte with Vorpal Spikes (3) autos first, then cast Rupture (1) once it's used.",
+        "Never use Rupture (1) and Feral Scream (2) together into a ready Riposte; she parries the first one.",
+        "Rupture (1) the spot she Lunges to, not where she's standing.",
         "Back off when she's lined up a vital; give her nothing to proc."
       ],
-      "early": "Farm from behind minions with E and heal off the wave with Carnivore. Don't take trades while Riposte is up.",
-      "spike": "At 5 her R wins extended fights. Feast her only when she's low and her R is down.",
+      "early": "Farm from behind minions with Vorpal Spikes (3) and heal off the wave with Carnivore. Don't take trades while Riposte is up.",
+      "spike": "At 5 her Grand Challenge (Ult) wins extended fights. Feast her only when she's low and her Grand Challenge (Ult) is down.",
       "wave": "Let her push and farm under tower. You're stronger in team fights than she is.",
       "jungle": "Ask for a gank after she's used Riposte; she has to Lunge to escape.",
       "build": "Grasp. Tank items; armor boots.",

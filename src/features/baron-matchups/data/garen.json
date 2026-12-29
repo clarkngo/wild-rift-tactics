@@ -2,28 +2,28 @@
   "enemy": "garen",
   "patch": "draft",
   "reviewed": false,
-  "summary": "Simple and strong: Q silence and speed burst, E spin, passive regen, R execute. Wins short melee trades early, but has no ranged answer and falls off against kiting and true damage.",
+  "summary": "Simple and strong: Decisive Strike (1) silence and speed burst, Judgment (3) spin, passive regen, Demacian Justice (Ult) execute. Wins short melee trades early, but has no ranged answer and falls off against kiting and true damage.",
   "threats": [
-    "Q (Decisive Strike) silences you; you can't cast spells for its duration.",
-    "W (Courage) gives tenacity and damage reduction during your trade.",
+    "Decisive Strike (1) silences you; you can't cast spells for its duration.",
+    "Courage (2) gives tenacity and damage reduction during your trade.",
     "Perseverance (passive) regenerates HP if he isn't hit for a few seconds.",
-    "R (Demacian Justice) at level 5 is an execute that scales with your missing HP."
+    "Demacian Justice (Ult) at level 5 is an execute that scales with your missing HP."
   ],
   "matchups": [
     {
       "champion": "teemo",
       "rating": "good",
       "confidence": "medium",
-      "why": "Garen has no ranged option, so every Teemo auto is free damage and keeps his passive regen off. Blinding Dart makes his autos miss, including the empowered Q strike.",
+      "why": "Garen has no ranged option, so every Teemo auto is free damage and keeps his passive regen off. Blinding Dart makes his autos miss, including the empowered Decisive Strike (1) strike.",
       "trading": [
         "Auto him whenever he steps up; constant chip damage stops Perseverance regen.",
         "When he Qs toward you, Blinding Dart then Move Quick away.",
-        "Never let him get on you with E up and no blind available."
+        "Never let him get on you with Judgment (3) up and no blind available."
       ],
       "early": "Bully him at level 1. Keep him low so he can't contest creeps.",
-      "spike": "At 5 his R can execute you through a blind. Stay above ~40% HP and shroom his approach paths.",
+      "spike": "At 5 his Demacian Justice (Ult) can execute you through a blind. Stay above ~40% HP and shroom his approach paths.",
       "wave": "Hold the wave near your side; he has to cross open ground to reach you.",
-      "jungle": "Garen relies on Q speed and Flash to escape. Ping your jungler when Q is down.",
+      "jungle": "Garen relies on Decisive Strike (1) speed and Flash to escape. Ping your jungler when Blinding Dart (1) is down.",
       "build": "Electrocute or Phase Rush. AP damage items; boots early.",
       "remember": "Keep hitting him. No regen, no reach."
     },
@@ -31,34 +31,34 @@
       "champion": "fiora",
       "rating": "good",
       "confidence": "high",
-      "why": "Riposte parries Garen's Q silence and stuns him back, and vitals' true damage ignores his armor and W damage reduction. Fiora wins the lane and the side lane later.",
+      "why": "Riposte parries Garen's Decisive Strike (1) silence and stuns him back, and vitals' true damage ignores his armor and Courage (2) damage reduction. Fiora wins the lane and the side lane later.",
       "trading": [
-        "Hold W (Riposte) for his Q; a parried silence leaves him stunned in vitals range.",
-        "Lunge onto vitals and get out before his E spin finishes its full duration.",
+        "Hold Riposte (2) for his Decisive Strike (1); a parried silence leaves him stunned in vitals range.",
+        "Lunge onto vitals and get out before his Judgment (3) spin finishes its full duration.",
         "Re-engage just before his passive regen kicks in so he never heals between trades.",
-        "Don't Riposte his E spin; save it for the Q or his R."
+        "Don't Riposte his Judgment (3) spin; save it for the Decisive Strike (1) or his Demacian Justice (Ult)."
       ],
       "early": "Pressure him from level 1; trade on vitals and deny his regen windows.",
-      "spike": "At 5 your R heal zone wins any extended fight with him, and his R execute only matters if you're already low.",
-      "wave": "Push and look for plates when his Q is on cooldown.",
-      "jungle": "Your jungler isn't needed, but a gank after you parry his Q is an easy kill.",
+      "spike": "At 5 your Grand Challenge (Ult) heal zone wins any extended fight with him, and his Demacian Justice (Ult) execute only matters if you're already low.",
+      "wave": "Push and look for plates when his Decisive Strike (1) is on cooldown.",
+      "jungle": "Your jungler isn't needed, but a gank after you parry his Decisive Strike (1) is an easy kill.",
       "build": "Conqueror. Bruiser items; armor boots.",
-      "remember": "Parry the Q, then punish."
+      "remember": "Parry the Lunge (1), then punish."
     },
     {
       "champion": "darius",
       "rating": "neutral",
       "confidence": "medium",
-      "why": "Darius out-sustains Garen in long fights if he reaches 5 stacks, but Garen's Q silence can interrupt his combo. Trades come down to who uses key spells first.",
+      "why": "Darius out-sustains Garen in long fights if he reaches 5 stacks, but Garen's Decisive Strike (1) silence can interrupt his combo. Trades come down to who uses key spells first.",
       "trading": [
-        "Pull with E when his Q is down to avoid the silence.",
-        "Hit the outer edge of Q on him to heal through his spin.",
+        "Pull with Apprehend (3) when his Decisive Strike (1) is down to avoid the silence.",
+        "Hit the outer edge of Decimate (1) on him to heal through his spin.",
         "Don't let him reset with passive; keep pressure on him."
       ],
-      "early": "Even at levels 1–2. Use your E pull when he steps up after using Q.",
-      "spike": "Both ults execute at 5. Count stacks and his R damage before committing.",
+      "early": "Even at levels 1–2. Use your Apprehend (3) pull when he steps up after using Decisive Strike (1).",
+      "spike": "Both ults execute at 5. Count stacks and his Demacian Justice (Ult) damage before committing.",
       "wave": "Slow-push; trade when he walks up to farm.",
-      "jungle": "He's gankable once Q (his speed burst) is down.",
+      "jungle": "He's gankable once Decisive Strike (1) (his speed burst) is down.",
       "build": "Conqueror. Bruiser items and armor boots.",
       "remember": "Wait out the silence, then stack him."
     },
@@ -66,17 +66,17 @@
       "champion": "poppy",
       "rating": "neutral",
       "confidence": "low",
-      "why": "Garen has no dashes for your W to stop, and his passive regen undoes your poke. Neither of you can kill the other early, so the lane comes down to wall stuns and ganks.",
+      "why": "Garen has no dashes for your Steadfast Presence (2) to stop, and his passive regen undoes your poke. Neither of you can kill the other early, so the lane comes down to wall stuns and ganks.",
       "trading": [
-        "E (Heroic Charge) him into a wall when he walks up near the edge of the lane.",
+        "Heroic Charge (3) him into a wall when he walks up near the edge of the lane.",
         "Throw your buckler and pick it up for the shield before he silences you.",
-        "Walk away from his E (Judgment) spin; don't stand in it trading autos.",
-        "Q (Hammer Shock) where he'll be after he dashes in with Q speed."
+        "Walk away from his Judgment (3) spin; don't stand in it trading autos.",
+        "Hammer Shock (1) where he'll be after he dashes in with Decisive Strike (1) speed."
       ],
-      "early": "Even. Trade near walls where your E stuns him, and back off when he Q's toward you.",
-      "spike": "At 5 his R executes. Use your R to knock him away when he goes for it.",
-      "wave": "Slow-push and trade when his Q is on cooldown.",
-      "jungle": "He has no escape besides Q speed. Gank when it's down.",
+      "early": "Even. Trade near walls where your Heroic Charge (3) stuns him, and back off when he uses Decisive Strike (1) toward you.",
+      "spike": "At 5 his Demacian Justice (Ult) executes. Use your Keeper's Verdict (Ult) to knock him away when he goes for it.",
+      "wave": "Slow-push and trade when his Decisive Strike (1) is on cooldown.",
+      "jungle": "He has no escape besides Decisive Strike (1) speed. Gank when it's down.",
       "build": "Grasp of the Undying. Armor boots; armor items.",
       "remember": "Wall stun the walk-up."
     },
@@ -84,17 +84,17 @@
       "champion": "chogath",
       "rating": "neutral",
       "confidence": "low",
-      "why": "Garen's Q silence and spin win short trades, but your Q knock-up and W silence stop his combo. Both of you heal, so the lane comes down to who lands crowd control first.",
+      "why": "Garen's Decisive Strike (1) silence and spin win short trades, but your Rupture (1) knock-up and Feral Scream (2) silence stop his combo. Both of you heal, so the lane comes down to who lands crowd control first.",
       "trading": [
-        "Q (Rupture) him when he runs at you with his Q speed boost.",
-        "Silence him with W (Feral Scream) so he can't use Q while you trade.",
-        "Spike him with E (Vorpal Spikes) and back off before he spins.",
+        "Rupture (1) him when he runs at you with his Decisive Strike (1) speed boost.",
+        "Silence him with Feral Scream (2) so he can't use Decisive Strike (1) while you trade.",
+        "Spike him with Vorpal Spikes (3) and back off before he spins.",
         "Walk away after trades to let Carnivore heal you on the wave."
       ],
-      "early": "Even. Trade when he walks up to farm, and back off when he has Q ready.",
-      "spike": "At 5 both R's execute. Feast him when he's low, before he can ult you.",
-      "wave": "Slow-push and trade on his Q cooldown, before Garen can spin.",
-      "jungle": "Your Q and W lock him in place for ganks.",
+      "early": "Even. Trade when he walks up to farm, and back off when he has Decisive Strike (1) ready.",
+      "spike": "At 5 both ultimates execute. Feast him when he's low, before he can ult you.",
+      "wave": "Slow-push and trade on his Decisive Strike (1) cooldown, before Garen can spin.",
+      "jungle": "Your Rupture (1) and Feral Scream (2) lock him in place for ganks.",
       "build": "Grasp. Armor boots; tank items.",
       "remember": "Knock up the run, silence the spin."
     },
@@ -102,16 +102,16 @@
       "champion": "nasus",
       "rating": "bad",
       "confidence": "high",
-      "why": "Garen silences Nasus every time he walks up to stack Q, and his short Q + E trades out-damage Nasus at levels 1–5. Nasus only catches up if he farms safely to mid-game and his stacks take over.",
+      "why": "Garen silences Nasus every time he walks up to stack Siphoning Strike (1), and his short Decisive Strike (1) + Judgment (3) trades out-damage Nasus at levels 1–5. Nasus only catches up if he farms safely to mid-game and his stacks take over.",
       "trading": [
-        "Avoid trading early; when he commits with Q, W (Wither) him so he can't chase or spin at full speed.",
-        "Stack Q on minions only when his Q is on cooldown, so he can't silence you mid-stack.",
+        "Avoid trading early; when he commits with Decisive Strike (1), Wither (2) him so he can't chase or spin at full speed.",
+        "Stack Siphoning Strike (1) on minions only when his Decisive Strike (1) is on cooldown, so he can't silence you mid-stack.",
         "Back off as soon as he gets to you; you lose extended trades until you have stacks and items.",
-        "E (Spirit Fire) the wave from range to clear it without walking into his spin."
+        "Spirit Fire (3) the wave from range to clear it without walking into his spin."
       ],
-      "early": "Give up contested creeps and survive; last-hit with Q only when Garen's Q is on cooldown.",
-      "spike": "R helps you survive his R execute. Still avoid 1v1 until you have items.",
-      "wave": "Farm under tower; stack Q on cannon minions.",
+      "early": "Give up contested creeps and survive; last-hit with Siphoning Strike (1) only when Garen's Decisive Strike (1) is on cooldown.",
+      "spike": "Fury of the Sands (Ult) helps you survive his Demacian Justice (Ult) execute. Still avoid 1v1 until you have items.",
+      "wave": "Farm under tower; stack Siphoning Strike (1) on cannon minions.",
       "jungle": "Ask for an early gank when he overextends.",
       "build": "Grasp or Phase Rush. Armor boots.",
       "remember": "Survive and stack."

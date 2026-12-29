@@ -183,7 +183,7 @@
           "name": "Poppy",
           "img": "Poppy",
           "id": "poppy",
-          "text": "A tank who beats dash skirmishers: her W stops dashes near her, which shuts down Irelia and Yasuo."
+          "text": "A tank who beats dash skirmishers: her Steadfast Presence (2) stops dashes near her, which shuts down Irelia and Yasuo."
         },
         {
           "name": "Fiora",
@@ -195,13 +195,13 @@
           "name": "Mordekaiser",
           "img": "Mordekaiser",
           "id": "mordekaiser",
-          "text": "A juggernaut who wins even more against tanks: his R steals their stats inside his realm."
+          "text": "A juggernaut who wins even more against tanks: his Realm of Death (Ult) steals their stats inside his realm."
         },
         {
           "name": "Malphite",
           "img": "Malphite",
           "id": "malphite",
-          "text": "A tank who beats auto-attack skirmishers like Jax: his armor and E attack-speed slow cut their damage."
+          "text": "A tank who beats auto-attack skirmishers like Jax: his armor and Ground Slam (3) attack-speed slow cut their damage."
         },
         {
           "name": "Irelia",
