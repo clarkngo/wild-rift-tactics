@@ -204,7 +204,7 @@
         {
           "role": "baron",
           "edge": "us",
-          "note": "Malphite's armor and E attack-speed slow shut down Tryndamere's auto attacks; Q poke chips him from range."
+          "note": "Malphite's armor and Ground Slam (3) attack-speed slow shut down Tryndamere's auto attacks; Seismic Shard (1) poke chips him from range."
         },
         {
           "role": "jungle",
@@ -380,7 +380,7 @@
         {
           "role": "jungle",
           "edge": "them",
-          "note": "Gwen needs items to fight. Amumu's ganks with his Q and ult are stronger early, so Gwen farms and plays near Akali."
+          "note": "Gwen needs items to fight. Amumu's ganks with Bandage Toss (1) and Curse of the Sad Mummy (Ult) are stronger early, so Gwen farms and plays near Akali."
         },
         {
           "role": "mid",

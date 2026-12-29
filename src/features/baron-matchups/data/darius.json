@@ -2,83 +2,83 @@
   "enemy": "darius",
   "patch": "draft",
   "reviewed": false,
-  "summary": "Lane bully who wants to stack Hemorrhage and snowball off one won extended fight. He has no real gap closer besides E pull, so kiting and disengage beat him; standing still in melee range loses.",
+  "summary": "Lane bully who wants to stack Hemorrhage and snowball off one won extended fight. He has no real gap closer besides Apprehend (3) pull, so kiting and disengage beat him; standing still in melee range loses.",
   "threats": [
-    "Outer edge of Q (Decimate) deals bonus damage and heals him: never stand on the blade's ring.",
-    "E (Apprehend) pull defines his threat range. When it's on cooldown he is very vulnerable.",
+    "Outer edge of Decimate (1) deals bonus damage and heals him: never stand on the blade's ring.",
+    "Apprehend (3) pull defines his threat range. When it's on cooldown he is very vulnerable.",
     "5 stacks of Hemorrhage give Noxian Might. Don't extend a fight once he has 3+ stacks on you.",
-    "R (Noxian Guillotine) at level 5 executes and resets on kill, so low-HP fights become lethal."
+    "Noxian Guillotine (Ult) at level 5 executes and resets on kill, so low-HP fights become lethal."
   ],
   "matchups": [
     {
       "champion": "teemo",
       "rating": "good",
       "confidence": "medium",
-      "why": "Teemo's range and Blinding Dart cut Darius's damage at the source: a blinded Darius misses autos, so he can't stack Hemorrhage or land W. Move Quick lets you walk out of E range, and he has no other way to reach you.",
+      "why": "Teemo's range and Blinding Dart cut Darius's damage at the source: a blinded Darius misses autos, so he can't stack Hemorrhage or land Crippling Strike (2). Move Quick lets you walk out of Apprehend (3) range, and he has no other way to reach you.",
       "trading": [
-        "Auto + Toxic Shot when he walks up to last-hit, then step back out of E range.",
-        "Save Q (Blinding Dart) for when he commits; blind him the moment he starts auto-ing or casts W.",
-        "When he casts Q, walk fully out of the blade or inside it. Never stay on the outer ring.",
-        "If he lands E, blind immediately and Move Quick away. Don't trade back."
+        "Auto + Toxic Shot when he walks up to last-hit, then step back out of Apprehend (3) range.",
+        "Save Blinding Dart (1) for when he commits; blind him the moment he starts auto-ing or casts Crippling Strike (2).",
+        "When he casts Decimate (1), walk fully out of the blade or inside it. Never stay on the outer ring.",
+        "If he lands Apprehend (3), blind immediately and Move Quick away. Don't trade back."
       ],
-      "early": "Level 1 is your window: he can't reach you without burning E. Poke freely and make him choose between creeps and HP.",
-      "spike": "At 5, place mushrooms (R) in river and tri-brush to stop ganks and slow his approach. Respect his R: if you're under ~40% and he has 4+ stacks, back off.",
+      "early": "Level 1 is your window: he can't reach you without burning Apprehend (3). Poke freely and make him choose between creeps and HP.",
+      "spike": "At 5, place mushrooms with Noxious Trap (Ult) in river and tri-brush to stop ganks and slow his approach. Respect his Noxian Guillotine (Ult): if you're under ~40% and he has 4+ stacks, back off.",
       "wave": "Keep the wave slightly on your side so he must walk through your poke to farm, and your jungler can collapse on him.",
-      "jungle": "Darius has no escape once E is down. Ping your jungler when he wastes E on a wave or misses it on you.",
+      "jungle": "Darius has no escape once Apprehend (3) is down. Ping your jungler when he wastes Apprehend (3) on a wave or misses it on you.",
       "build": "Electrocute for kill pressure or Phase Rush for safety. Get boots early to kite; build armor if he gets ahead.",
-      "remember": "Blind the W, dodge the ring, stay out of E range."
+      "remember": "Blind the Move Quick (2), dodge the ring, stay out of Toxic Shot (3) range."
     },
     {
       "champion": "jayce",
       "rating": "good",
       "confidence": "medium",
-      "why": "Cannon-form Jayce can poke Darius out of lane before Darius ever reaches him. Hammer E (Thundering Blow) knocks him away mid-combo, buying time to swap back to range and kite.",
+      "why": "Cannon-form Jayce can poke Darius out of lane before Darius ever reaches him. Thundering Blow (3, hammer) knocks him away mid-combo, buying time to swap back to range and kite.",
       "trading": [
-        "Cannon Q (boosted through Acceleration Gate when mana allows) when he steps forward for creeps.",
-        "If he walks at you: Hammer E to knock him back, swap to cannon, and walk away.",
-        "Only use Hammer Q in when his E is on cooldown, then get out before he stacks you.",
+        "Shock Blast (1, cannon) (boosted through Acceleration Gate when mana allows) when he steps forward for creeps.",
+        "If he walks at you: Thundering Blow (3, hammer) to knock him back, swap to cannon, and walk away.",
+        "Only use To the Skies! (1, hammer) in when his Apprehend (3) is on cooldown, then get out before he stacks you.",
         "Never take an extended hand-to-hand trade; Jayce wins on burst, not sustain."
       ],
-      "early": "Lv 1–3: cannon autos plus Q poke. Keep him low so he can't contest the wave without risking a fight at low HP.",
-      "spike": "Your power doesn't spike at 5 like his does. Darius's R gives him a real kill threat, so get your poke done early and play farther back once he's level 5.",
-      "wave": "If you've poked him down, freeze near your tower so he has to walk through Cannon Q range to farm.",
-      "jungle": "Call your jungler when he's below half. Hammer E can knock him straight into your jungler.",
+      "early": "Lv 1–3: cannon autos plus Shock Blast (1) poke. Keep him low so he can't contest the wave without risking a fight at low HP.",
+      "spike": "Your power doesn't spike at 5 like his does. Darius's Noxian Guillotine (Ult) gives him a real kill threat, so get your poke done early and play farther back once he's level 5.",
+      "wave": "If you've poked him down, freeze near your tower so he has to walk through Cannon Decimate (1) range to farm.",
+      "jungle": "Call your jungler when he's below half. Thundering Blow (3, hammer) can knock him straight into your jungler.",
       "build": "Electrocute or Phase Rush. Lethality items; buy armor boots early if he's snowballing.",
-      "remember": "Knock him off you with Hammer E, never brawl."
+      "remember": "Knock him off you with Thundering Blow (3, hammer), never brawl."
     },
     {
       "champion": "malphite",
       "rating": "neutral",
       "confidence": "high",
-      "why": "Malphite's armor and passive shield blunt Darius's early trades, and Q steals his move speed so he can't chase. But Darius's damage stays high with armor pen and bleed, so you won't kill him; you just won't lose.",
+      "why": "Malphite's armor and passive shield blunt Darius's early trades, and Seismic Shard (1) steals his move speed so he can't chase. But Darius's damage stays high with armor pen and bleed, so you won't kill him; you just won't lose.",
       "trading": [
-        "Q (Seismic Shard) when he walks up, then walk away with the stolen speed.",
-        "E (Ground Slam) once he's auto-ing you; slower attacks mean fewer Hemorrhage stacks.",
+        "Seismic Shard (1) when he walks up, then walk away with the stolen speed.",
+        "Ground Slam (3) once he's auto-ing you; slower attacks mean fewer Hemorrhage stacks.",
         "Keep Granite Shield up. Don't take minion aggro that pops it right before a trade.",
-        "Never stand in melee range while his Q is off cooldown."
+        "Never stand in melee range while his Decimate (1) is off cooldown."
       ],
-      "early": "Farm safely and Q poke. You won't win a level 1–3 all-in, so aim for a quiet lane.",
-      "spike": "At 5 your R gives kill threat with a jungler and an escape. With armor, you can survive his R.",
+      "early": "Farm safely and Seismic Shard (1) poke. You won't win a level 1–3 all-in, so aim for a quiet lane.",
+      "spike": "At 5 your Unstoppable Force (Ult) gives kill threat with a jungler and an escape. With armor, you can survive his Noxian Guillotine (Ult).",
       "wave": "Let him push and farm under tower. Darius struggles to dive Malphite.",
-      "jungle": "Your R is great gank setup. Ping your jungler when R is up and he's pushed past the middle of the lane.",
-      "build": "Grasp of the Undying. Early armor plus anti-heal (Bramble Vest into Thornmail) cuts his Q healing.",
-      "remember": "Shield up, slow his attacks with E, Q and walk away."
+      "jungle": "Your Unstoppable Force (Ult) is great gank setup. Ping your jungler when Unstoppable Force (Ult) is up and he's pushed past the middle of the lane.",
+      "build": "Grasp of the Undying. Early armor plus anti-heal (Bramble Vest into Thornmail) cuts his Decimate (1) healing.",
+      "remember": "Shield up, slow his attacks with Ground Slam (3), Seismic Shard (1) and walk away."
     },
     {
       "champion": "garen",
       "rating": "neutral",
       "confidence": "medium",
-      "why": "Garen's Q silence stops Darius casting E or Q mid-trade, and W gives tenacity against his slow and pull. Darius still wins long fights at full stacks, so trade short and let your passive regen between trades.",
+      "why": "Garen's Decisive Strike (1) silence stops Darius casting Apprehend (3) or Decimate (1) mid-trade, and Courage (2) gives tenacity against his slow and pull. Darius still wins long fights at full stacks, so trade short and let your passive regen between trades.",
       "trading": [
-        "Q right after he uses E, or as he walks forward, so he can't answer with spells.",
-        "Don't spin (E) through a full fight. He'll reach 5 stacks and out-sustain you with Q heals.",
-        "Disengage after each short trade to let Perseverance regen. He has no sustain besides Q.",
-        "When he winds up Q, walk into him (inside the blade) to deny the heal."
+        "Decisive Strike (1) right after he uses Apprehend (3), or as he walks forward, so he can't answer with spells.",
+        "Don't spin (Judgment (3)) through a full fight. He'll reach 5 stacks and out-sustain you with Decimate (1) heals.",
+        "Disengage after each short trade to let Perseverance regen. He has no sustain besides Decimate (1).",
+        "When he winds up Decimate (1), walk into him (inside the blade) to deny the heal."
       ],
-      "early": "Levels 1–2 are even. Short Q-silence trades only; walk away before his Hemorrhage reaches 3 stacks.",
+      "early": "Levels 1–2 are even. Short Decisive Strike (1)-silence trades only; walk away before his Hemorrhage reaches 3 stacks.",
       "spike": "Both ults execute at 5. Track his HP and be the one to land the first execute.",
       "wave": "Slow-push and take short trades when he steps up. Freeze if he gets ahead.",
-      "jungle": "He's gankable after he uses E. Your Q gives your jungler the silence window.",
+      "jungle": "He's gankable after he uses Apprehend (3). Your Decisive Strike (1) gives your jungler the silence window.",
       "build": "Conqueror. Armor boots and an anti-heal item if he snowballs.",
       "remember": "Silence him before he combos, and never sit at 5 stacks."
     },
@@ -86,17 +86,17 @@
       "champion": "mordekaiser",
       "rating": "neutral",
       "confidence": "medium",
-      "why": "Both are slow juggernauts. Darius out-damages Mordekaiser early with Hemorrhage stacks, but Mordekaiser's W shield and isolated Q trade back hard. The lane comes down to who lands their pull first and who fights inside the other's cooldown window.",
+      "why": "Both are slow juggernauts. Darius out-damages Mordekaiser early with Hemorrhage stacks, but Mordekaiser's Indestructible (2) shield and isolated Obliterate (1) trade back hard. The lane comes down to who lands their pull first and who fights inside the other's cooldown window.",
       "trading": [
-        "Q (Obliterate) him when he walks up alone to farm; isolated Q hits much harder.",
-        "Hold E (Death's Grasp) until his E is on cooldown, then pull him into your Q.",
-        "Shield with W (Indestructible) as his Hemorrhage stacks build, then recast to heal.",
-        "Walk out of the outer ring of his Q (Decimate); it heals him and adds stacks."
+        "Obliterate (1) him when he walks up alone to farm; isolated Obliterate (1) hits much harder.",
+        "Hold Death's Grasp (3) until his Apprehend (3) is on cooldown, then pull him into your Obliterate (1).",
+        "Shield with Indestructible (2) as his Hemorrhage stacks build, then recast to heal.",
+        "Walk out of the outer ring of his Decimate (1); it heals him and adds stacks."
       ],
-      "early": "Even. Trade with Q when he farms, and back off once he has 3+ Hemorrhage stacks on you.",
-      "spike": "At 5 your R takes him away from his jungler and steals his stats. Ult before he has stacks on you so his R can't execute you.",
-      "wave": "Slow-push and trade on his E cooldown; don't fight in his full wave.",
-      "jungle": "He has no escape once E is down. Gank then, and pull him into your jungler.",
+      "early": "Even. Trade with Obliterate (1) when he farms, and back off once he has 3+ Hemorrhage stacks on you.",
+      "spike": "At 5 your Realm of Death (Ult) takes him away from his jungler and steals his stats. Ult before he has stacks on you so his Noxian Guillotine (Ult) can't execute you.",
+      "wave": "Slow-push and trade on his Apprehend (3) cooldown; don't fight in his full wave.",
+      "jungle": "He has no escape once Apprehend (3) is down. Gank then, and pull him into your jungler.",
       "build": "Conqueror. Magic-pen bruiser items; armor boots against his autos.",
       "remember": "Pull second, realm before stacks."
     },
@@ -104,16 +104,16 @@
       "champion": "nasus",
       "rating": "bad",
       "confidence": "high",
-      "why": "Darius denies Nasus's farming: every Q stack you go for puts you in his E and auto range. He out-damages you heavily before level 5 and can zone you off the wave entirely.",
+      "why": "Darius denies Nasus's farming: every Siphoning Strike (1) stack you go for puts you in his Apprehend (3) and auto range. He out-damages you heavily before level 5 and can zone you off the wave entirely.",
       "trading": [
-        "Don't trade. Last-hit with Q only when his E is on cooldown.",
-        "If he engages, W (Wither) him to cut his attack and move speed, then walk away.",
+        "Don't trade. Last-hit with Siphoning Strike (1) only when his Apprehend (3) is on cooldown.",
+        "If he engages, Wither (2) him to cut his attack and move speed, then walk away.",
         "If he gets 3+ stacks on you, disengage immediately."
       ],
-      "early": "Give up some creeps. Your goal is surviving to level 5 with a reasonable Q stack count.",
-      "spike": "R gives you extra HP and resists, but still avoid 1v1s until you have items and stacks.",
-      "wave": "Let him push and farm with Q under tower. Never overextend.",
-      "jungle": "Ask for an early gank: he has to push to pressure you. Call it when his E is down.",
+      "early": "Give up some creeps. Your goal is surviving to level 5 with a reasonable Siphoning Strike (1) stack count.",
+      "spike": "Fury of the Sands (Ult) gives you extra HP and resists, but still avoid 1v1s until you have items and stacks.",
+      "wave": "Let him push and farm with Siphoning Strike (1) under tower. Never overextend.",
+      "jungle": "Ask for an early gank: he has to push to pressure you. Call it when his Apprehend (3) is down.",
       "build": "Grasp or Phase Rush. Armor boots early; Bramble Vest for anti-heal.",
       "remember": "Survive and stack. You win the 25-minute game, not the 3-minute one."
     },
@@ -121,17 +121,17 @@
       "champion": "sion",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Darius wins extended melee fights, and Sion is a slow tank who has to stand near him to farm. Hemorrhage stacks out-damage Sion's shield, and Darius's E pull can drag Sion out of a charged Q. If you're locked in, give up early trades and scale.",
+      "why": "Darius wins extended melee fights, and Sion is a slow tank who has to stand near him to farm. Hemorrhage stacks out-damage Sion's shield, and Darius's Apprehend (3) pull can drag Sion out of a charged Decimating Smash (1). If you're locked in, give up early trades and scale.",
       "trading": [
-        "E (Roar of the Slayer) him from range to poke, then walk away; never take an extended trade.",
-        "Charge Q only when his E is on cooldown; otherwise he pulls you and cancels it.",
-        "Shield with W as he commits, and recast it before his Hemorrhage reaches 5 stacks.",
-        "Stand away from the outer ring of his Q (Decimate); it heals him and hits hard."
+        "Roar of the Slayer (3) him from range to poke, then walk away; never take an extended trade.",
+        "Charge Decimating Smash (1) only when his Apprehend (3) is on cooldown; otherwise he pulls you and cancels it.",
+        "Shield with Soul Furnace (2) as he commits, and recast it before his Hemorrhage reaches 5 stacks.",
+        "Stand away from the outer ring of his Decimate (1); it heals him and hits hard."
       ],
       "early": "Farm safely and give up contested creeps. He wins levels 1–3 and every long trade.",
-      "spike": "At 5 his R executes; back off when you have 3+ stacks on you. Use your R to roam, not to fight him.",
-      "wave": "Let him push and farm under tower; he has no gap closer besides E to dive you.",
-      "jungle": "He has no escape once E is down. Ask for a gank then, and stun him with Q for your jungler.",
+      "spike": "At 5 his Noxian Guillotine (Ult) executes; back off when you have 3+ stacks on you. Use your Unstoppable Onslaught (Ult) to roam, not to fight him.",
+      "wave": "Let him push and farm under tower; he has no gap closer besides Apprehend (3) to dive you.",
+      "jungle": "He has no escape once Apprehend (3) is down. Ask for a gank then, and stun him with Decimating Smash (1) for your jungler.",
       "build": "Grasp of the Undying. Armor boots and Thornmail; you out-scale him in team fights.",
       "remember": "Survive, scale, out-team-fight him."
     },
@@ -139,17 +139,17 @@
       "champion": "poppy",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Darius doesn't dash, so your W does little, and his E is a pull you can't stop. Hemorrhage stacks out-damage your tankiness in every long trade. If you're locked in, poke and wall-stun him, then back off.",
+      "why": "Darius doesn't dash, so your Steadfast Presence (2) does little, and his Apprehend (3) is a pull you can't stop. Hemorrhage stacks out-damage your tankiness in every long trade. If you're locked in, poke and wall-stun him, then back off.",
       "trading": [
-        "E (Heroic Charge) him into a wall, then walk away before he stacks Hemorrhage.",
-        "Q (Hammer Shock) and step back; don't stand in melee range trading autos.",
-        "Walk out of the outer ring of his Q (Decimate); it heals him.",
-        "Save your R to knock him away when he goes for a 5-stack all-in."
+        "Heroic Charge (3) him into a wall, then walk away before he stacks Hemorrhage.",
+        "Hammer Shock (1) and step back; don't stand in melee range trading autos.",
+        "Walk out of the outer ring of his Decimate (1); it heals him.",
+        "Save your Keeper's Verdict (Ult) to knock him away when he goes for a 5-stack all-in."
       ],
       "early": "Farm safely and avoid long trades. He wins every level 1–3 fight that lasts.",
-      "spike": "At 5 his R executes. Use your R to knock him out of range before he can finish you.",
+      "spike": "At 5 his Noxian Guillotine (Ult) executes. Use your Keeper's Verdict (Ult) to knock him out of range before he can finish you.",
       "wave": "Let him push and farm under tower; he has no dash to dive you.",
-      "jungle": "He has no escape once E is down. Ask for a gank then and wall-stun him for your jungler.",
+      "jungle": "He has no escape once Apprehend (3) is down. Ask for a gank then and wall-stun him for your jungler.",
       "build": "Grasp of the Undying. Armor boots and Thornmail.",
       "remember": "Wall stun, walk away."
     },
@@ -157,19 +157,19 @@
       "champion": "chogath",
       "rating": "bad",
       "confidence": "low",
-      "why": "Darius wins long melee fights, and you have no dash to walk away from Hemorrhage stacks. If he dodges your Q and pulls you, your healing can't keep up early. If you're locked in, land Q first and never fight without it.",
+      "why": "Darius wins long melee fights, and you have no dash to walk away from Hemorrhage stacks. If he dodges your Rupture (1) and pulls you, your healing can't keep up early. If you're locked in, land Rupture (1) first and never fight without it.",
       "trading": [
-        "Q (Rupture) where he walks to farm, then W (Feral Scream) to silence him before he can pull.",
+        "Rupture (1) where he walks to farm, then Feral Scream (2) to silence him before he can pull.",
         "Walk away while he's silenced; don't stay for a long fight.",
-        "Spike him with E (Vorpal Spikes) from range to slow him as he walks in.",
-        "Stand out of the outer edge of his Q (Decimate)."
+        "Spike him with Vorpal Spikes (3) from range to slow him as he walks in.",
+        "Stand out of the outer edge of his Decimate (1)."
       ],
-      "early": "Farm from range with E and heal with Carnivore. Don't take trades without Q ready.",
-      "spike": "At 5 both R's execute. Feast him when he's low and his Hemorrhage stacks have dropped.",
+      "early": "Farm from range with Vorpal Spikes (3) and heal with Carnivore. Don't take trades without Rupture (1) ready.",
+      "spike": "At 5 both ultimates execute. Feast him when he's low and his Hemorrhage stacks have dropped.",
       "wave": "Let him push and farm under tower; he can't dive you easily early.",
-      "jungle": "Ask for ganks when his E pull is down; your Q and W lock him in place.",
+      "jungle": "Ask for ganks when his Apprehend (3) pull is down; your Rupture (1) and Feral Scream (2) lock him in place.",
       "build": "Grasp. Armor boots; tank items.",
-      "remember": "Q and silence, then walk away."
+      "remember": "Rupture (1) and silence, then walk away."
     }
   ]
 }

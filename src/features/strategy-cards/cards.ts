@@ -45,7 +45,7 @@ export const CARDS: StrategyCard[] = [
     takeaway: 'THEY MISS IT. YOU STEP IN.',
     summary: 'The safest trade is the one right after your opponent burns their key spell. Step in, hit, and step out before it comes back.',
     tips: [
-      'Know the one spell that wins their trades: Darius E, Fiora W, Jax E, Renekton W.',
+      'Know the one spell that wins their trades: Darius’s Apprehend (3), Fiora’s Riposte (2), Jax’s Counter Strike (3), Renekton’s Ruthless Predator (2).',
       'When it goes on cooldown (on a minion, or a miss), walk forward immediately.',
       'Leave before it comes back. A short trade you win beats a long one you might not.',
     ],
@@ -548,7 +548,7 @@ export const CARDS: StrategyCard[] = [
     tips: [
       'Buy the cheap anti-heal component on your first or second back, not as your final item.',
       'It matters most against champions whose kit heals in every trade.',
-      'Apply it right before their big heal (Aatrox R, Mundo R, Volibear W).',
+      'Apply it right before their big heal (Aatrox’s World Ender (Ult), Mundo’s Maximum Dosage (Ult), Volibear’s Frenzied Maul (2)).',
     ],
     examples: { label: 'Big healers in Baron lane', champions: ['aatrox', 'drmundo', 'volibear', 'darius', 'illaoi'] },
     scene: () =>
@@ -565,7 +565,7 @@ export const CARDS: StrategyCard[] = [
     takeaway: 'VS %HP + TRUE DMG: BUY HEALTH',
     summary: 'Champions with true or %HP damage go straight through resistances. Against them, raw health and a sustain plan beat stacking armor.',
     tips: [
-      'Fiora vitals, Vayne W, Gwen Q centre and Camille Q2 ignore armor.',
+      'Fiora’s vitals, Vayne’s Silver Bolts (2), the centre of Gwen’s Snip Snip! (1) and Camille’s second Precision Protocol (1) ignore armor.',
       'Health items still help; armor alone does not.',
       'Short trades are your friend: true damage wins the long ones.',
     ],
@@ -627,7 +627,7 @@ export const CARDS: StrategyCard[] = [
     summary: 'Juggernauts like Darius and Mordekaiser hit hard but have little mobility. Ranged champions win by hitting them, then stepping back before they arrive.',
     tips: [
       'Auto, then step back: keep them at the edge of your range.',
-      'Save your escape for their one gap closer (Darius E, Mordekaiser E).',
+      'Save your escape for their one gap closer (Darius’s Apprehend (3), Mordekaiser’s Death’s Grasp (3)).',
       'Juggernauts get stronger in long fights; never let them catch you without an escape.',
     ],
     examples: { label: 'Juggernauts that get kited', champions: ['darius', 'mordekaiser', 'urgot', 'illaoi', 'garen'] },

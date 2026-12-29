@@ -4,27 +4,27 @@
   "reviewed": false,
   "summary": "Ranged poke champion who wins lane by harassing melee players and blinding their autos. He's fragile and has no hard CC; anyone who can reach him with spells (not autos) or tank his poke until level 5 makes his life hard.",
   "threats": [
-    "Q (Blinding Dart) blinds you, so your autos miss. It's his only real defensive tool; track its cooldown.",
-    "Toxic Shot (E) adds poison to every auto. Standing near the wave means taking free damage.",
-    "W (Move Quick) gives him burst speed to kite away or chase.",
-    "R (Noxious Trap) at level 5: mushrooms slow and poison. Brush and river get dangerous to walk through."
+    "Blinding Dart (1) blinds you, so your autos miss. It's his only real defensive tool; track its cooldown.",
+    "Toxic Shot (3) adds poison to every auto. Standing near the wave means taking free damage.",
+    "Move Quick (2) gives him burst speed to kite away or chase.",
+    "Noxious Trap (Ult) at level 5: mushrooms slow and poison. Brush and river get dangerous to walk through."
   ],
   "matchups": [
     {
       "champion": "pantheon",
       "rating": "good",
       "confidence": "medium",
-      "why": "Pantheon's damage is mostly spells, so Blinding Dart barely matters. W (Shield Vault) is a point-and-click dash and stun that reaches Teemo from range, and Comet Spear out-pokes him early.",
+      "why": "Pantheon's damage is mostly spells, so Blinding Dart barely matters. Shield Vault (2) is a point-and-click dash and stun that reaches Teemo from range, and Comet Spear out-pokes him early.",
       "trading": [
-        "Throw empowered Q (at 5 Mortal Will stacks) whenever he steps up to last-hit.",
-        "W onto him, then Q + autos during the stun. If he blinds you, keep casting Q instead of auto-ing.",
-        "Hold E (Aegis Assault) to block his auto poke when he tries to trade back.",
-        "After W, walk back. Don't chase him through Move Quick."
+        "Throw empowered Comet Spear (1) (at 5 Mortal Will stacks) whenever he steps up to last-hit.",
+        "Shield Vault (2) onto him, then Comet Spear (1) + autos during the stun. If he blinds you, keep casting Comet Spear (1) instead of auto-ing.",
+        "Hold Aegis Assault (3) to block his auto poke when he tries to trade back.",
+        "After Shield Vault (2), walk back. Don't chase him through Move Quick."
       ],
-      "early": "Levels 1–3 are yours. Take the push and look for W + Q all-ins once he's below ~60%.",
-      "spike": "At 5 he can start placing mushrooms; walk around brush. Your R lets you roam if he's hiding under tower.",
+      "early": "Levels 1–3 are yours. Take the push and look for Shield Vault (2) + Comet Spear (1) all-ins once he's below ~60%.",
+      "spike": "At 5 he can start placing mushrooms; walk around brush. Your Grand Starfall (Ult) lets you roam if he's hiding under tower.",
       "wave": "Slow-push and crash; take plates while he can't stop you.",
-      "jungle": "W stun is easy gank setup. Call your jungler when he pushes past the middle of the lane.",
+      "jungle": "Shield Vault (2) stun is easy gank setup. Call your jungler when he pushes past the middle of the lane.",
       "build": "Electrocute or Conqueror. Lethality items; MR boots if his poke is still hurting.",
       "remember": "Spells reach him, autos don't. Stun, spear, repeat."
     },
@@ -34,15 +34,15 @@
       "confidence": "medium",
       "why": "Cannon-form Jayce matches Teemo's range and has far longer poke through Acceleration Gate. Shock Blast isn't affected by blind, so Teemo loses every range trade.",
       "trading": [
-        "Gated Cannon Q whenever he walks up to farm. He can't answer from that range.",
-        "If he blinds you, swap to spells: Q and Hammer E still hit.",
-        "Hammer Q onto him only when his W is down so he can't Move Quick out.",
+        "Gated Shock Blast (1, cannon) whenever he walks up to farm. He can't answer from that range.",
+        "If he blinds you, swap to spells: Shock Blast (1) and Thundering Blow (3, hammer) still hit.",
+        "To the Skies! (1, hammer) onto him only when his Move Quick (2) is down so he can't Move Quick out.",
         "Stay out of brush he's had time to shroom."
       ],
       "early": "Win the poke war from level 1. Push him low and make him back.",
       "spike": "His shrooms at 5 slow you; buy sweeper-style vision or walk around brush. Your lane pressure shouldn't drop.",
       "wave": "Push and take plates. Freeze only if you need to back off.",
-      "jungle": "Teemo is squishy with no CC. If he overextends, Hammer E knocks him toward your jungler.",
+      "jungle": "Teemo is squishy with no CC. If he overextends, Thundering Blow (3, hammer) knocks him toward your jungler.",
       "build": "Electrocute or Phase Rush. Lethality items.",
       "remember": "You out-range him. Make every trade a long-range one."
     },
@@ -50,34 +50,34 @@
       "champion": "malphite",
       "rating": "neutral",
       "confidence": "medium",
-      "why": "Teemo's damage is magic, so Malphite's armor does nothing, but Q (Seismic Shard) is a point-and-click poke that blind can't stop. You won't kill him alone, and he can't kill you.",
+      "why": "Teemo's damage is magic, so Malphite's armor does nothing, but Seismic Shard (1) is a point-and-click poke that blind can't stop. You won't kill him alone, and he can't kill you.",
       "trading": [
-        "Q him each time it's off cooldown; spells can't miss to blind.",
-        "Don't walk into the wave to auto-farm while he's poking. Last-hit with Q if you must.",
-        "Once you're level 5, R + jungler is the kill threat. Track his Move Quick."
+        "Seismic Shard (1) him each time it's off cooldown; spells can't miss to blind.",
+        "Don't walk into the wave to auto-farm while he's poking. Last-hit with Seismic Shard (1) if you must.",
+        "Once you're level 5, Unstoppable Force (Ult) + jungler is the kill threat. Track his Move Quick."
       ],
-      "early": "Farm with Q and accept some chip damage. Buy an early MR item if he's winning.",
-      "spike": "R at 5 gives you a gank threat. His mushrooms make walking up harder.",
-      "wave": "Let him push and farm under tower with Q; he can't dive you.",
-      "jungle": "Your R plus your jungler kills him. Call it when his W is down.",
+      "early": "Farm with Seismic Shard (1) and accept some chip damage. Buy an early MR item if he's winning.",
+      "spike": "Unstoppable Force (Ult) at 5 gives you a gank threat. His mushrooms make walking up harder.",
+      "wave": "Let him push and farm under tower with Seismic Shard (1); he can't dive you.",
+      "jungle": "Your Unstoppable Force (Ult) plus your jungler kills him. Call it when his Move Quick (2) is down.",
       "build": "Grasp of the Undying. Early MR (Mercury's Treads or an MR item).",
-      "remember": "Buy MR, Q poke, wait for R."
+      "remember": "Buy MR, Seismic Shard (1) poke, wait for Unstoppable Force (Ult)."
     },
     {
       "champion": "darius",
       "rating": "bad",
       "confidence": "high",
-      "why": "Darius needs to stand next to his opponent, and Teemo kites him with blind and Move Quick. A blinded Darius can't stack Hemorrhage with autos, and his only gap closer is E.",
+      "why": "Darius needs to stand next to his opponent, and Teemo kites him with blind and Move Quick. A blinded Darius can't stack Hemorrhage with autos, and his only gap closer is Apprehend (3).",
       "trading": [
-        "Don't walk at him while Q (Blinding Dart) is up. Wait for him to use it on a wave or trade.",
-        "E pull him only when he's in range and W is on cooldown.",
+        "Don't walk at him while Blinding Dart (1) is up. Wait for him to use it on a wave or trade.",
+        "Apprehend (3) pull him only when he's in range and Move Quick (2) is on cooldown.",
         "Use brush to hide your approach so he can't pre-emptively kite.",
-        "Once you land E, Q + W immediately. Don't auto into a blind."
+        "Once you land Apprehend (3), Decimate (1) + Crippling Strike (2) immediately. Don't auto into a blind."
       ],
       "early": "Give up some creeps under tower. Your goal is reaching items and level 5 without dying to poke.",
-      "spike": "At 5 your R gives kill threat if you land E. Watch for mushrooms in brush.",
+      "spike": "At 5 your Noxian Guillotine (Ult) gives kill threat if you land Apprehend (3). Watch for mushrooms in brush.",
       "wave": "Let him push and farm under tower; don't walk into the wave.",
-      "jungle": "Ask for ganks; he has no hard CC. Call when his W is down.",
+      "jungle": "Ask for ganks; he has no hard CC. Call when his Move Quick (2) is down.",
       "build": "Conqueror. Ghost for chasing. MR boots early.",
       "remember": "Wait out blind, then pull."
     },
@@ -85,33 +85,33 @@
       "champion": "garen",
       "rating": "bad",
       "confidence": "medium",
-      "why": "Garen can't fight back at range, and constant Teemo autos stop his passive regen. Blind cuts his empowered Q auto; his only chance is reaching Teemo with Q speed when blind is down.",
+      "why": "Garen can't fight back at range, and constant Teemo autos stop his passive regen. Blind cuts his empowered Decisive Strike (1) auto; his only chance is reaching Teemo with Blinding Dart (1) speed when blind is down.",
       "trading": [
-        "Wait for Blinding Dart to go on cooldown before you Q in.",
-        "Q also removes slows, so use it to walk through mushrooms.",
-        "Spin (E) through him if he's close; blind doesn't stop your spin.",
+        "Wait for Blinding Dart to go on cooldown before you Decisive Strike (1) in.",
+        "Decisive Strike (1) also removes slows, so use it to walk through mushrooms.",
+        "Spin (Judgment (3)) through him if he's close; blind doesn't stop your spin.",
         "Back off after each trade; staying in lets him poke you more."
       ],
       "early": "Concede some creeps under tower and buy MR early; his poke adds up fast.",
-      "spike": "At 5 your R executes him if he gets low. Mushrooms make chasing risky.",
-      "wave": "Let him push and farm under tower with E; don't walk into his poke.",
-      "jungle": "Ask for ganks; your Q silence makes him easy to finish.",
+      "spike": "At 5 your Demacian Justice (Ult) executes him if he gets low. Mushrooms make chasing risky.",
+      "wave": "Let him push and farm under tower with Judgment (3); don't walk into his poke.",
+      "jungle": "Ask for ganks; your Decisive Strike (1) silence makes him easy to finish.",
       "build": "Conqueror or Phase Rush. Ghost for chasing. MR boots.",
-      "remember": "Wait for blind, then Q."
+      "remember": "Wait for blind, then Decisive Strike (1)."
     },
     {
       "champion": "mordekaiser",
       "rating": "bad",
       "confidence": "low",
-      "why": "Teemo out-ranges Mordekaiser and kites him with Move Quick, and Mordekaiser has no dash to close the gap. Blind does little to your spell damage, but you take poke every time you walk up. If you're locked in, farm safely and use your R to win the fight he can't kite.",
+      "why": "Teemo out-ranges Mordekaiser and kites him with Move Quick, and Mordekaiser has no dash to close the gap. Blind does little to your spell damage, but you take poke every time you walk up. If you're locked in, farm safely and use your Realm of Death (Ult) to win the fight he can't kite.",
       "trading": [
-        "Q (Obliterate) him only when he walks into range to last-hit; don't chase him through poke.",
-        "E (Death's Grasp) pull him when he's in range and Move Quick is on cooldown.",
-        "Shield with W (Indestructible) to absorb his poke, then recast to heal.",
+        "Obliterate (1) him only when he walks into range to last-hit; don't chase him through poke.",
+        "Death's Grasp (3) pull him when he's in range and Move Quick is on cooldown.",
+        "Shield with Indestructible (2) to absorb his poke, then recast to heal.",
         "Walk around mushrooms at 5; buy Oracle Lens if he covers your side of the map."
       ],
       "early": "Farm safely and accept some poke. He out-trades you at range, but your spells ignore his blind.",
-      "spike": "At 5 your R takes him into a 1v1 where he can't kite away. Pull him with E first, then ult.",
+      "spike": "At 5 your Realm of Death (Ult) takes him into a 1v1 where he can't kite away. Pull him with Death's Grasp (3) first, then ult.",
       "wave": "Let him push and farm under tower; he can't dive you.",
       "jungle": "He escapes with Move Quick. Gank when it's on cooldown.",
       "build": "Conqueror. MR boots and magic-pen bruiser items.",
@@ -121,19 +121,19 @@
       "champion": "chogath",
       "rating": "bad",
       "confidence": "low",
-      "why": "Teemo out-ranges you, and his Blinding Dart cancels your empowered E autos. You have no dash, so he kites you all lane. If you're locked in, farm with E from range and look for Q when he walks up.",
+      "why": "Teemo out-ranges you, and his Blinding Dart cancels your empowered Vorpal Spikes (3) autos. You have no dash, so he kites you all lane. If you're locked in, farm with Vorpal Spikes (3) from range and look for Rupture (1) when he walks up.",
       "trading": [
-        "Q (Rupture) where he steps to auto you; he walks in to poke.",
-        "Silence him with W (Feral Scream) so he can't use Move Quick to escape.",
-        "Use E (Vorpal Spikes) on the wave so the spikes hit him behind his minions.",
+        "Rupture (1) where he steps to auto you; he walks in to poke.",
+        "Silence him with Feral Scream (2) so he can't use Move Quick to escape.",
+        "Use Vorpal Spikes (3) on the wave so the spikes hit him behind his minions.",
         "Walk around his mushrooms; never face-check brush."
       ],
-      "early": "Farm with E and heal with Carnivore. Don't chase him without Q ready.",
-      "spike": "At 5 your R executes him if he's low. Land Q and W first, then Feast.",
+      "early": "Farm with Vorpal Spikes (3) and heal with Carnivore. Don't chase him without Rupture (1) ready.",
+      "spike": "At 5 your Feast (Ult) executes him if he's low. Land Rupture (1) and Feral Scream (2) first, then Feast.",
       "wave": "Let him push and farm under tower; Carnivore heals his poke.",
-      "jungle": "Ask for ganks when his W is down; he's easy to catch with Q.",
+      "jungle": "Ask for ganks when his Move Quick (2) is down; he's easy to catch with Blinding Dart (1).",
       "build": "Grasp. Magic resist items; magic resist boots.",
-      "remember": "Q where he walks, not where he is."
+      "remember": "Rupture (1) where he walks, not where he is."
     }
   ]
 }

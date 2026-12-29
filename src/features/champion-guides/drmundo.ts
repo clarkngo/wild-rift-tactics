@@ -27,21 +27,21 @@ export const drmundo: Guide = {
       name: 'Heartsteel',
       slot: 'core',
       when: 'First item in most games',
-      why: 'Big HP, ability haste and regen, and every charged hit on a champion adds permanent HP. Your W, E and R all scale with bonus HP, so it raises your damage and your healing.',
+      why: 'Big HP, ability haste and regen, and every charged hit on a champion adds permanent HP. Your Heart Zapper (2), Blunt Force Trauma (3) and Maximum Dosage (Ult) all scale with bonus HP, so it raises your damage and your healing.',
       confidence: 'medium',
     },
     {
       name: 'Sunfire Aegis',
       slot: 'core',
       when: 'First or second; first if you need wave clear or face melee',
-      why: 'HP and armor plus a damage aura that scales with bonus HP. Helps you push under-tower waves and keeps damaging while you run at people with R.',
+      why: 'HP and armor plus a damage aura that scales with bonus HP. Helps you push under-tower waves and keeps damaging while you run at people with Maximum Dosage (Ult).',
       confidence: 'medium',
     },
     {
       name: 'Titanic Hydra',
       slot: 'core',
       when: 'Second or third when the enemy has squishy carries',
-      why: 'HP and AD, and its cleave adds damage to your attacks and hits everything in a cone. Pairs with E’s attack reset for fast wave clear and real damage in fights.',
+      why: 'HP and AD, and its cleave adds damage to your attacks and hits everything in a cone. Pairs with Blunt Force Trauma (3)’s attack reset for fast wave clear and real damage in fights.',
       confidence: 'medium',
     },
     {
@@ -110,8 +110,8 @@ export const drmundo: Guide = {
     {
       name: 'Mantle of the Twelfth Hour',
       slot: 'situational',
-      when: 'Into burst that drops you before R can heal',
-      why: 'HP and haste; when you fall low it gives bonus HP, tenacity, speed and a heal. It buys the seconds you need to press R.',
+      when: 'Into burst that drops you before Maximum Dosage (Ult) can heal',
+      why: 'HP and haste; when you fall low it gives bonus HP, tenacity, speed and a heal. It buys the seconds you need to press Maximum Dosage (Ult).',
       confidence: 'low',
     },
     {
@@ -134,11 +134,11 @@ export const drmundo: Guide = {
       rating: 'bad',
       plan: 'Steelcaps into Vayne or Jayce, Mercury’s into Teemo or Kennen. Rush Heartsteel for HP and regen, then Randuin’s Omen into crit Vayne or Force of Nature into AP poke.',
       tips: [
-        'Last-hit with Q from range so you don’t have to walk into their autos. A Q that hits the champion instead refunds its whole cost.',
-        'Don’t chase at levels 1–3. Farm under poke, use passive regen and W grey health, and back when you’re low instead of trading.',
-        'Vayne’s W deals true damage based on max HP, so pure HP stacking feeds her. Mix in armor and keep your R for when she commits.',
-        'At 5, R plus its move speed is how you finally reach them. Use it when they overstep, not just to survive poke.',
-        'Ask your jungler to gank: ranged tops have weak escapes once their dash or flash is down, and your Q slow lets the jungler reach them.',
+        'Last-hit with Infected Bonesaw (1) from range so you don’t have to walk into their autos. A Infected Bonesaw (1) that hits the champion instead refunds its whole cost.',
+        'Don’t chase at levels 1–3. Farm under poke, use passive regen and Heart Zapper (2) grey health, and back when you’re low instead of trading.',
+        'Vayne’s Silver Bolts (2) deals true damage based on max HP, so pure HP stacking feeds her. Mix in armor and keep your Maximum Dosage (Ult) for when she commits.',
+        'At 5, Maximum Dosage (Ult) plus its move speed is how you finally reach them. Use it when they overstep, not just to survive poke.',
+        'Ask your jungler to gank: ranged tops have weak escapes once their dash or flash is down, and your Infected Bonesaw (1) slow lets the jungler reach them.',
       ],
     },
     {
@@ -151,8 +151,8 @@ export const drmundo: Guide = {
       tips: [
         'They win short trades and their damage ignores HP (Fiora true damage, Gwen %HP magic). Don’t trade when their main ability is up.',
         'Hold your passive in mind: it eats only one immobilize, so Jax’s stun or Irelia’s stun after the first one still lands.',
-        'Use auto, E, auto when they dash in to last-hit; E resets your attack and hits harder the lower you are.',
-        'Don’t take extended fights before level 5. With R up, fight when they’ve used their dash or parry.',
+        'Use auto, Blunt Force Trauma (3), auto when they dash in to last-hit; Blunt Force Trauma (3) resets your attack and hits harder the lower you are.',
+        'Don’t take extended fights before level 5. With Maximum Dosage (Ult) up, fight when they’ve used their dash or parry.',
         'Give up plates if you need to. A Mundo with two items still matters in team fights; a dead one doesn’t.',
       ],
     },
@@ -164,11 +164,11 @@ export const drmundo: Guide = {
       rating: 'bad',
       plan: 'Steelcaps into Darius, Garen or Sett; Mercury’s into Mordekaiser. Bramble Vest first into Darius, then Heartsteel and Thornmail.',
       tips: [
-        'They out-damage you at levels 1–3. Q them when they walk up to farm and walk away; never stand in a long trade early.',
-        'Into Darius, leave before he builds five bleed stacks and don’t let him hit the outer edge of his Q on you.',
-        'Pre-build anti-heal: Bramble Vest cuts Darius’s Q healing and Mordekaiser’s W.',
-        'At 5, press R at around half HP, not at 10%. Its base HP scales with missing HP, but they can kill you before the regen lands.',
-        'They have no dash. Freeze the wave near your tower and use Q to farm safely; ask for ganks when they overextend.',
+        'They out-damage you at levels 1–3. Use Infected Bonesaw (1) on them when they walk up to farm and walk away; never stand in a long trade early.',
+        'Into Darius, leave before he builds five bleed stacks and don’t let him hit the outer edge of his Infected Bonesaw (1) on you.',
+        'Pre-build anti-heal: Bramble Vest cuts Darius’s Decimate (1) healing and Mordekaiser’s Indestructible (2).',
+        'At 5, press Maximum Dosage (Ult) at around half HP, not at 10%. Its base HP scales with missing HP, but they can kill you before the regen lands.',
+        'They have no dash. Freeze the wave near your tower and use Infected Bonesaw (1) to farm safely; ask for ganks when they overextend.',
       ],
     },
     {
@@ -179,9 +179,9 @@ export const drmundo: Guide = {
       rating: 'neutral',
       plan: 'Steelcaps into Malphite, Ornn or Sion; Mercury’s into Cho’Gath. Heartsteel first (big HP targets give it value), then Titanic Hydra for damage.',
       tips: [
-        'Q deals damage based on current HP, so it hits tanks hard. Spam it on them when you can afford the HP.',
+        'Infected Bonesaw (1) deals damage based on current HP, so it hits tanks hard. Spam it on them when you can afford the HP.',
         'Neither of you kills the other early. Farm, out-sustain with passive regen, and take plates when they back.',
-        'Their ultimate is a big engage for team fights. Stay near your carries and run at their backline with R after they use it.',
+        'Their ultimate is a big engage for team fights. Stay near your carries and run at their backline with Maximum Dosage (Ult) after they use it.',
         'Black Cleaver is an option late into stacked armor, but most games Hydra plus Heartsteel is enough.',
       ],
     },
@@ -194,7 +194,7 @@ export const drmundo: Guide = {
       tips: [
         'Stack armor before HP: HP alone melts to attack-speed carries.',
         'Thornmail applies Grievous Wounds to anyone who autos you, so it also cuts life steal.',
-        'Walk at the backline with R and let the marksman decide whether to hit you or run.',
+        'Walk at the backline with Maximum Dosage (Ult) and let the marksman decide whether to hit you or run.',
       ],
     },
     {
@@ -203,7 +203,7 @@ export const drmundo: Guide = {
       build: 'Mercury’s Treads, Heartsteel, Force of Nature; Kaenic Rookern into burst.',
       tips: [
         'Magic resist plus HP; Force of Nature gets stronger the more abilities hit you.',
-        'Wait for their key spells (stuns, roots) to go on cooldown, then R and walk forward.',
+        'Wait for their key spells (stuns, roots) to go on cooldown, then Maximum Dosage (Ult) and walk forward.',
         'Your passive blocks the first immobilize: walk over the canister for the heal.',
       ],
     },
@@ -214,9 +214,9 @@ export const drmundo: Guide = {
       tips: [
         'Example: Mordekaiser in your lane, Brand mid or support, and a fed Kalista bot. Two of the three threats deal magic damage.',
         'Build against the damage that hits you every fight first. Answer the fed carry with one armor item, not three: Thornmail for auto-attackers, then Twinguard for both resists.',
-        'Don’t skip Heartsteel for pure resists. Your W, E and R all scale with bonus HP, so without HP you survive but can’t heal back or deal damage.',
+        'Don’t skip Heartsteel for pure resists. Your Heart Zapper (2), Blunt Force Trauma (3) and Maximum Dosage (Ult) all scale with bonus HP, so without HP you survive but can’t heal back or deal damage.',
         'Skip Frozen Heart on Mundo: about a third of its value is mana, which he doesn’t use.',
-        'Mordekaiser’s ult isn’t crowd control, so your passive won’t block it. Use R by about half HP inside it; nobody can help you there.',
+        'Mordekaiser’s ult isn’t crowd control, so your passive won’t block it. Use Maximum Dosage (Ult) by about half HP inside it; nobody can help you there.',
       ],
     },
     {
@@ -225,7 +225,7 @@ export const drmundo: Guide = {
       build: 'Mercury’s Treads, Amaranth’s Twinguard; Sterak’s Gage if they still lock you down.',
       tips: [
         'Your passive handles one stun; tenacity handles the rest. Mercury’s gives 30%, Twinguard more once you’re in a fight.',
-        'Bait the first CC with the passive before you press R, so R isn’t wasted while you can’t move.',
+        'Bait the first CC with the passive before you press Maximum Dosage (Ult), so it isn’t wasted while you can’t move.',
       ],
     },
     {
@@ -243,7 +243,7 @@ export const drmundo: Guide = {
       build: 'Amaranth’s Twinguard and resist items over raw HP; skip Warmog’s.',
       tips: [
         'Vayne, Fiora and Gwen get stronger the more HP you buy. Balance HP with armor or magic resist.',
-        'Fight them only with R up; its regen is what outlasts %HP damage.',
+        'Fight them only with Maximum Dosage (Ult) up; its regen is what outlasts %HP damage.',
       ],
     },
     {
@@ -252,7 +252,7 @@ export const drmundo: Guide = {
       build: 'Heartsteel, then Warmog’s Armor once you have lots of bonus HP; Kaenic Rookern into AP poke.',
       tips: [
         'Warmog’s refills you between poke rounds once you have enough bonus HP, so siege fails against you.',
-        'Your Q is long-range poke too: answer their poke with cleavers instead of walking in.',
+        'Your Infected Bonesaw (1) is long-range poke too: answer their poke with cleavers instead of walking in.',
         'Engage only when your team can follow; a lone Mundo diving into poke just gets kited.',
       ],
     },
@@ -265,8 +265,8 @@ export const drmundo: Guide = {
     'Spirit Visage was removed in patch 7.0 and the Stoneplate enchant in 7.2. Older guides that list them are out of date.',
   ],
   remember: [
-    'Levels 1–3 are your weakest: farm with Q and don’t trade.',
-    'Press R at about half HP, not at the last second.',
+    'Levels 1–3 are your weakest: farm with Infected Bonesaw (1) and don’t trade.',
+    'Press Maximum Dosage (Ult) at about half HP, not at the last second.',
     'Your passive blocks one immobilize; pick up the canister for the heal.',
     'HP first, then armor or magic resist based on who is hitting you.',
     'Buy Bramble Vest early into any healer.',

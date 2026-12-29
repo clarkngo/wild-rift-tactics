@@ -2,28 +2,28 @@
   "enemy": "irelia",
   "patch": "draft",
   "reviewed": false,
-  "summary": "Wave-dependent duelist who dashes through minions with Q resets and wins extended fights at full passive stacks. She's strongest when there are low-HP minions to dash on and weakest when you deny her stacks or land CC on her before she stuns you.",
+  "summary": "Wave-dependent duelist who dashes through minions with Bladesurge (1) resets and wins extended fights at full passive stacks. She's strongest when there are low-HP minions to dash on and weakest when you deny her stacks or land CC on her before she stuns you.",
   "threats": [
-    "Q (Bladesurge) resets on kills or on marked targets, so a low-HP wave is her highway to you.",
+    "Bladesurge (1) resets on kills or on marked targets, so a low-HP wave is her highway to you.",
     "Passive (Ionian Fervor): at max stacks she gains big attack speed and bonus on-hit damage. Don't fight her at 4+ stacks.",
-    "E (Flawless Duet) stuns along the line between her two blades and marks you for a Q reset.",
-    "R (Vanguard's Edge) at 5 marks everyone it hits and leaves a blade wall that slows you if you walk through it."
+    "Flawless Duet (3) stuns along the line between her two blades and marks you for a Bladesurge (1) reset.",
+    "Vanguard's Edge (Ult) at 5 marks everyone it hits and leaves a blade wall that slows you if you walk through it."
   ],
   "matchups": [
     {
       "champion": "malphite",
       "rating": "good",
       "confidence": "medium",
-      "why": "Irelia's damage is mostly physical autos and on-hit, which Malphite's armor and E (Ground Slam) attack-speed slow cut down hard. His targeted Q poke chips her every time she dashes into the wave, and she can't kill him through stacked armor.",
+      "why": "Irelia's damage is mostly physical autos and on-hit, which Malphite's armor and Ground Slam (3) attack-speed slow cut down hard. His targeted Seismic Shard (1) poke chips her every time she dashes into the wave, and she can't kill him through stacked armor.",
       "trading": [
-        "Q (Seismic Shard) her as she dashes onto a minion near you; the speed steal makes her follow-up dash harder.",
-        "The moment she's in melee range, E (Ground Slam) to slow her attack speed before her passive stacks up.",
+        "Seismic Shard (1) her as she dashes onto a minion near you; the speed steal makes her follow-up dash harder.",
+        "The moment she's in melee range, Ground Slam (3) to slow her attack speed before her passive stacks up.",
         "Keep Granite Shield up before she engages; don't let minion aggro pop it.",
-        "Walk sideways out of her E line rather than backwards. The stun only hits along the line between the blades."
+        "Walk sideways out of her Flawless Duet (3) line rather than backwards. The stun only hits along the line between the blades."
       ],
-      "early": "Farm safely and Q poke. She'll try to dash in with stacks; slow her attacks with E and let your armor do the work.",
-      "spike": "At 5, your R lets your jungler kill her through her dashes. Her R slows you, so don't chase through the blade wall.",
-      "wave": "Keep the wave near your tower and avoid letting it get low near you; low-HP minions give her free Q resets.",
+      "early": "Farm safely and Seismic Shard (1) poke. She'll try to dash in with stacks; slow her attacks with Ground Slam (3) and let your armor do the work.",
+      "spike": "At 5, your Unstoppable Force (Ult) lets your jungler kill her through her dashes. Her Vanguard's Edge (Ult) slows you, so don't chase through the blade wall.",
+      "wave": "Keep the wave near your tower and avoid letting it get low near you; low-HP minions give her free Bladesurge (1) resets.",
       "jungle": "She escapes by dashing on minions. Ping your jungler when she's dashed in and the nearby minions are healthy.",
       "build": "Grasp of the Undying. Plated Steelcaps and early armor (Bramble Vest).",
       "remember": "Armor up, slow her attacks, deny her dash targets."
@@ -32,17 +32,17 @@
       "champion": "jax",
       "rating": "good",
       "confidence": "medium",
-      "why": "Counter Strike dodges Irelia's autos, which is most of her damage, and stuns her if she stays in. Jax trades well whenever she dashes in, and his R resists blunt her on-hit damage later.",
+      "why": "Counter Strike dodges Irelia's autos, which is most of her damage, and stuns her if she stays in. Jax trades well whenever she dashes in, and his Grandmaster's Might (Ult) resists blunt her on-hit damage later.",
       "trading": [
-        "Hold E (Counter Strike) until she dashes onto you, then activate it to dodge her autos and stun her.",
-        "Leap Strike (Q) onto her or a nearby minion to follow her if she dashes away.",
+        "Hold Counter Strike (3) until she dashes onto you, then activate it to dodge her autos and stun her.",
+        "Leap Strike (1) onto her or a nearby minion to follow her if she dashes away.",
         "Don't trade while Counter Strike is on cooldown and she has 4+ passive stacks.",
-        "Use W (Empower) to reset your auto timer and burst her during the stun."
+        "Use Empower (2) to reset your auto timer and burst her during the stun."
       ],
-      "early": "Even at level 1, then favored once you have E. Trade when she dashes into you and your E is ready.",
-      "spike": "At 5 your R gives armor/MR and on-hit damage, and you win extended fights. Her R slows you, so hold Q to cross it.",
+      "early": "Even at level 1, then favored once you have Counter Strike (3). Trade when she dashes into you and your Counter Strike (3) is ready.",
+      "spike": "At 5 your Grandmaster's Might (Ult) gives armor/MR and on-hit damage, and you win extended fights. Her Vanguard's Edge (Ult) slows you, so hold Leap Strike (1) to cross it.",
       "wave": "Keep the wave healthy near you so she has no low minions to dash through.",
-      "jungle": "She's gankable after she's used Q on you; call when she's stunned by your E.",
+      "jungle": "She's gankable after she's used Bladesurge (1) on you; call when she's stunned by your Counter Strike (3).",
       "build": "Conqueror. Trinity Force-style bruiser items; armor boots.",
       "remember": "Counter Strike her dash-in."
     },
@@ -50,35 +50,35 @@
       "champion": "poppy",
       "rating": "good",
       "confidence": "medium",
-      "why": "Irelia's whole kit is dashes, and Poppy's W stops every one of them. Once she's grounded in front of you, E (Heroic Charge) carries her into a wall for a stun and she has no way out.",
+      "why": "Irelia's whole kit is dashes, and Poppy's Steadfast Presence (2) stops every one of them. Once she's grounded in front of you, Heroic Charge (3) carries her into a wall for a stun and she has no way out.",
       "trading": [
-        "Cast W (Steadfast Presence) the moment she starts dashing through minions toward you.",
-        "E (Heroic Charge) her into a wall once her dash is stopped for the stun.",
+        "Cast Steadfast Presence (2) the moment she starts dashing through minions toward you.",
+        "Heroic Charge (3) her into a wall once her dash is stopped for the stun.",
         "Stand on your thrown buckler to pick up the shield before she commits.",
-        "Walk sideways out of her E (Flawless Duet) blades so she can't stun you back."
+        "Walk sideways out of her Flawless Duet (3) blades so she can't stun you back."
       ],
-      "early": "Trade whenever she dashes in. Without dashes she can't reach you, and your E punishes her near walls.",
-      "spike": "At 5 your R knocks her away or up. Hold W for her R dash and the follow-up Q.",
+      "early": "Trade whenever she dashes in. Without dashes she can't reach you, and your Heroic Charge (3) punishes her near walls.",
+      "spike": "At 5 your Keeper's Verdict (Ult) knocks her away or up. Hold Steadfast Presence (2) for her Vanguard's Edge (Ult) dash and the follow-up Bladesurge (1).",
       "wave": "Slow-push so she can't stack passive on minions near your tower safely.",
-      "jungle": "She escapes with Q dashes. Gank with W ready to stop them.",
+      "jungle": "She escapes with Bladesurge (1) dashes. Gank with Steadfast Presence (2) ready to stop them.",
       "build": "Grasp of the Undying. Plated Steelcaps and armor.",
-      "remember": "W the dash, E into the wall."
+      "remember": "Steadfast Presence (2) the dash, Heroic Charge (3) into the wall."
     },
     {
       "champion": "darius",
       "rating": "neutral",
       "confidence": "medium",
-      "why": "Darius wins any fight he can start with E pull, but Irelia's dash through minions can avoid his E, and her E stun interrupts his combo. The lane comes down to whether you land E before she lands her stun.",
+      "why": "Darius wins any fight he can start with Apprehend (3) pull, but Irelia's dash through minions can avoid his Apprehend (3), and her Flawless Duet (3) stun interrupts his combo. The lane comes down to whether you land Apprehend (3) before she lands her stun.",
       "trading": [
-        "E (Apprehend) pull her as soon as she dashes onto a minion within range.",
-        "Stack Hemorrhage with W and autos while she's stuck in melee range.",
-        "Walk sideways out of her E line rather than backwards.",
-        "Hit her with the outer edge of Q as she dashes away for damage and healing."
+        "Apprehend (3) pull her as soon as she dashes onto a minion within range.",
+        "Stack Hemorrhage with Crippling Strike (2) and autos while she's stuck in melee range.",
+        "Walk sideways out of her Flawless Duet (3) line rather than backwards.",
+        "Hit her with the outer edge of Decimate (1) as she dashes away for damage and healing."
       ],
-      "early": "Even. Trade when she dashes in and your E is ready; don't chase her through her wave.",
-      "spike": "At 5 your R resets on kill, but her R slows you. Track her R before committing.",
-      "wave": "Freeze near your tower so she has to dash through your E range.",
-      "jungle": "She escapes with Q dashes on minions. Gank when the nearby minions are healthy.",
+      "early": "Even. Trade when she dashes in and your Apprehend (3) is ready; don't chase her through her wave.",
+      "spike": "At 5 your Noxian Guillotine (Ult) resets on kill, but her Vanguard's Edge (Ult) slows you. Track her Vanguard's Edge (Ult) before committing.",
+      "wave": "Freeze near your tower so she has to dash through your Apprehend (3) range.",
+      "jungle": "She escapes with Bladesurge (1) dashes on minions. Gank when the nearby minions are healthy.",
       "build": "Conqueror. Armor boots; anti-heal isn't needed.",
       "remember": "Pull before she stuns."
     },
@@ -86,19 +86,19 @@
       "champion": "yasuo",
       "rating": "bad",
       "confidence": "low",
-      "why": "Wind Wall can't block Irelia's melee damage, and she dashes through the same minions Yasuo uses. Her E stun interrupts his Q knockup setups, and she wins extended trades at max passive.",
+      "why": "Wind Wall can't block Irelia's melee damage, and she dashes through the same minions Yasuo uses. Her Flawless Duet (3) stun interrupts his Steel Tempest (1) knockup setups, and she wins extended trades at max passive.",
       "trading": [
-        "Use E (Sweeping Blade) to dodge her Q dashes rather than trading back into a full passive.",
-        "Throw your Q3 tornado through her when she's lining up her E blades; the knockup cancels the stun setup.",
+        "Use Sweeping Blade (3) to dodge her Bladesurge (1) dashes rather than trading back into a full passive.",
+        "Throw your third Steel Tempest (1) tornado through her when she's lining up her Flawless Duet (3) blades; the knockup cancels the stun setup.",
         "Back off when she has 4+ passive stacks; that's when she wins every extended trade.",
-        "Trade only after she's used E. Without it she has no stun to stop your combo."
+        "Trade only after she's used Flawless Duet (3). Without it she has no stun to stop your combo."
       ],
-      "early": "Farm safely and trade only when her E is on cooldown. Don't dash through the wave toward her.",
-      "spike": "At 5 your R needs a knockup from your Q3 or a teammate; land it on her after she's spent E.",
+      "early": "Farm safely and trade only when her Flawless Duet (3) is on cooldown. Don't dash through the wave toward her.",
+      "spike": "At 5 your Last Breath (Ult) needs a knockup from your third Steel Tempest (1) or a teammate; land it on her after she's spent Flawless Duet (3).",
       "wave": "Keep the wave near your tower; don't fight her through low-HP minions.",
-      "jungle": "Ask for ganks; your Q3 knockup sets them up.",
+      "jungle": "Ask for ganks; your third Steel Tempest (1) knockup sets them up.",
       "build": "Conqueror. Crit items; armor boots.",
-      "remember": "Wait out her E, then knock her up."
+      "remember": "Wait out her Flawless Duet (3), then knock her up."
     }
   ]
 }
