@@ -884,3 +884,16 @@ html.light .gh-star { fill: #b8860b; }
 .card, .dr-card { transition: border-color 0.15s, transform 0.1s, box-shadow 0.1s; }
 .card:hover, .card:focus-visible, .dr-card:hover, .dr-card:focus-visible { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--hard-shadow-color); }
 @media (prefers-reduced-motion: reduce) { .card:hover, .card:focus-visible, .dr-card:hover, .dr-card:focus-visible { transform: none; } }
+
+/* Meta history timeline */
+.mh-timeline { list-style: none; margin: 12px 0 0; padding: 0 0 0 18px; border-left: 3px solid var(--border); }
+.mh-era { position: relative; }
+.mh-era::before { content: ''; position: absolute; left: -26px; top: 24px; width: 13px; height: 13px; border-radius: 999px; background: var(--accent); border: 2px solid var(--bg); }
+.mh-head { display: grid; gap: 2px; }
+.mh-when { font-size: 13px; color: var(--muted); }
+.mh-era h3 { margin: 14px 0 6px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+.mh-sources { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+.mh-claim { margin-bottom: 12px; }
+.mh-claim h3 { font-size: 1rem; margin: 0 0 8px; }
+.mh-claim p { margin: 8px 0 0; }
+.mh-timeline .matchup, #levers, #claims, #next { scroll-margin-top: 120px; }
