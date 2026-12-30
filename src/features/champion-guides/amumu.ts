@@ -3,7 +3,7 @@ import type { Guide } from './types';
 /**
  * Amumu (tank jungler), written as a beginner jungle guide. Kit, Smite, monsters, items and runes
  * checked on 28 Dec 2026 against the Wild Rift wiki (WR:Amumu, WR:Smite, WR:Monster). The wiki's
- * Amumu loadouts list Aftershock (not a Wild Rift keystone), Stoneplate and Protobelt-era
+ * Amumu loadouts list Aftershock (removed in 7.1), Stoneplate and Protobelt-era
  * enchants, Awakened Soulstealer (Adventure mode only since 7.2) and Searing Crown (unchecked), so
  * they aren't copied. Smite upgrade wording differs between wiki pages, so the guide says
  * "after a few uses". Spawn timers are left out on purpose: they change between patches.
@@ -181,7 +181,7 @@ export const amumu: Guide = {
     'Runes: Grasp of the Undying for a tank build, Electrocute for the AP build. Secondaries from the wiki loadouts: Nullifying Orb, Second Wind, Overgrowth, Transcendence.',
     'Beginner build: Plated Steelcaps or Mercury’s Treads, Sunfire Aegis, then one armor item and one magic resist item based on the enemy team.',
     'Ability order: Despair (2) at level 1 for the clear, Bandage Toss (1) at 2, Tantrum (3) at 3; max Despair (2) or Tantrum (3) first for clearing, and take Curse of the Sad Mummy (Ult) whenever you can.',
-    'Older guides list Aftershock (not in Wild Rift), Stoneplate Enchant (removed 7.2) and Protector’s Vow (removed 7.1).',
+    'Older guides list Aftershock (removed 7.1), Stoneplate Enchant (removed 7.2) and Protector’s Vow (removed 7.1).',
   ],
   remember: [
     'Six camps plus one Scuttle Crab = level 5.',
